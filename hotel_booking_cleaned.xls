@@ -1,0 +1,500 @@
+Booking_ID,Customer_Name,Age,City,Room_Type,Check_In,Check_Out,Price_Per_Night,Guests,Booking_Status,Payment_Method,Rating,Total_Nights,Booking_year,Booking_date,Booking_day,Booking_Month,Total_Amount,Revenue,Age_Category,Price_Category,Is_Cancelled
+HB0305,Vijay S,47.0,Kochi,Standard,2025-07-18,2025-07-24,1800.0,2,Completed,UPI,3.0,6,2025,July,Friday,2025-07,10800.0,10800.0,Middle Aged,Budget,0
+HB0500,Arun R,48.0,Hyderabad,Deluxe,2025-06-05,2025-06-09,3200.0,1,Cancelled,CARD,,4,2025,June,Thursday,2025-06,12800.0,0.0,Middle Aged,Budget,1
+HB0442,Vijay P,36.0,Hyderabad,Suite,2025-04-20,2025-04-24,6000.0,2,Completed,UPI,3.0,4,2025,April,Sunday,2025-04,24000.0,24000.0,Adult,Premium,0
+HB0154,Divya S,47.0,Mumbai,Standard,2025-04-18,2025-04-20,2100.0,2,Completed,CARD,3.0,2,2025,April,Friday,2025-04,4200.0,4200.0,Middle Aged,Budget,0
+HB0074,Meera M,37.0,Mumbai,Deluxe,2025-02-17,2025-02-25,3700.0,3,Completed,CARD,4.0,8,2025,February,Monday,2025-02,29600.0,29600.0,Adult,Premium,0
+HB0132,Divya K,49.0,Mumbai,Suite,2025-07-22,2025-07-25,5900.0,3,Completed,CARD,1.0,3,2025,July,Tuesday,2025-07,17700.0,17700.0,Middle Aged,Premium,0
+HB0205,Priya S,47.0,Chennai,Standard,2025-06-16,2025-06-22,2000.0,2,Pending,UPI,,6,2025,June,Monday,2025-06,12000.0,0.0,Middle Aged,Budget,0
+HB0010,Priya P,38.0,Bengaluru,Deluxe,2025-02-04,2025-02-12,3300.0,4,Completed,UPI,1.0,8,2025,February,Tuesday,2025-02,26400.0,26400.0,Adult,Premium,0
+HB0326,Kiran S,70.0,Hyderabad,Deluxe,2025-03-26,2025-03-30,3400.0,3,Completed,UPI,3.0,4,2025,March,Wednesday,2025-03,13600.0,13600.0,Senior,Premium,0
+HB0248,Ananya M,75.0,Chennai,Deluxe,2025-06-01,2025-06-04,3800.0,1,Completed,CARD,1.0,3,2025,June,Sunday,2025-06,11400.0,11400.0,Senior,Premium,0
+HB0466,Priya M,67.0,Bengaluru,Standard,2025-12-19,2025-12-20,2000.0,1,Completed,CARD,5.0,1,2025,December,Friday,2025-12,2000.0,2000.0,Senior,Budget,0
+HB0354,Vijay P,38.0,Hyderabad,Deluxe,2025-06-08,2025-06-09,3500.0,3,Cancelled,CASH,,1,2025,June,Sunday,2025-06,3500.0,0.0,Adult,Premium,1
+HB0290,Priya R,36.0,Chennai,Deluxe,2025-06-22,2025-06-27,3400.0,4,Completed,CASH,4.0,5,2025,June,Sunday,2025-06,17000.0,17000.0,Adult,Premium,0
+HB0085,Arun P,61.0,Delhi,Standard,2025-08-18,2025-08-23,2000.0,2,Completed,CASH,4.0,5,2025,August,Monday,2025-08,10000.0,10000.0,Senior,Budget,0
+HB0011,Rahul K,74.0,Hyderabad,Standard,2025-07-12,2025-07-15,2200.0,2,Completed,CARD,2.0,3,2025,July,Saturday,2025-07,6600.0,6600.0,Senior,Budget,0
+HB0325,Vijay K,52.0,Mumbai,Suite,2025-12-22,2025-12-26,6300.0,3,Cancelled,CASH,,4,2025,December,Monday,2025-12,25200.0,0.0,Middle Aged,Premium,1
+HB0079,Arun S,69.0,Chennai,Deluxe,2025-07-26,2025-07-29,3700.0,2,Cancelled,CARD,,3,2025,July,Saturday,2025-07,11100.0,0.0,Senior,Premium,1
+HB0031,Meera S,40.0,Delhi,Standard,2025-06-14,2025-06-15,1900.0,3,Completed,CASH,1.0,1,2025,June,Saturday,2025-06,1900.0,1900.0,Adult,Budget,0
+HB0185,Ananya S,74.0,Bengaluru,Standard,2025-06-30,2025-07-05,2200.0,3,Cancelled,UPI,,5,2025,June,Monday,2025-06,11000.0,0.0,Senior,Budget,1
+HB0196,Priya R,55.0,Hyderabad,Deluxe,2025-02-01,2025-02-08,3400.0,1,Completed,CARD,3.0,7,2025,February,Saturday,2025-02,23800.0,23800.0,Middle Aged,Premium,0
+HB0223,Ananya K,61.0,Kochi,Standard,2025-09-14,2025-09-22,2300.0,3,Completed,CASH,1.0,8,2025,September,Sunday,2025-09,18400.0,18400.0,Senior,Budget,0
+HB0210,Ananya S,67.0,Delhi,Deluxe,2025-10-12,2025-10-16,3200.0,4,Completed,CARD,3.0,4,2025,October,Sunday,2025-10,12800.0,12800.0,Senior,Budget,0
+HB0282,Rahul K,31.0,Mumbai,Deluxe,2025-06-27,2025-07-02,3700.0,1,Completed,UPI,1.0,5,2025,June,Friday,2025-06,18500.0,18500.0,Adult,Premium,0
+HB0209,Meera P,46.0,Chennai,Deluxe,2025-04-07,2025-04-14,3500.0,3,Completed,UPI,2.0,7,2025,April,Monday,2025-04,24500.0,24500.0,Middle Aged,Premium,0
+HB0125,Rahul P,66.0,Kochi,Standard,2025-11-09,2025-11-13,1700.0,1,Completed,UPI,3.0,4,2025,November,Sunday,2025-11,6800.0,6800.0,Senior,Budget,0
+HB0251,Ananya M,51.0,Hyderabad,Deluxe,2025-03-07,2025-03-08,3300.0,4,Completed,CASH,4.0,1,2025,March,Friday,2025-03,3300.0,3300.0,Middle Aged,Premium,0
+HB0077,Vijay S,55.0,Mumbai,Deluxe,2025-05-01,2025-05-02,3400.0,3,Completed,UPI,1.0,1,2025,May,Thursday,2025-05,3400.0,3400.0,Middle Aged,Premium,0
+HB0383,Meera M,51.0,Hyderabad,Standard,2025-12-12,2025-12-16,1900.0,4,Completed,CARD,4.0,4,2025,December,Friday,2025-12,7600.0,7600.0,Middle Aged,Budget,0
+HB0343,Kiran P,50.0,Hyderabad,Standard,2025-08-15,2025-08-16,2000.0,3,Completed,CARD,3.0,1,2025,August,Friday,2025-08,2000.0,2000.0,Middle Aged,Budget,0
+HB0324,Kiran P,28.0,Chennai,Deluxe,2025-12-01,2025-12-09,3400.0,1,Pending,CASH,,8,2025,December,Monday,2025-12,27200.0,0.0,Young Adult,Premium,0
+HB0245,Vijay R,32.0,Hyderabad,Deluxe,2025-08-18,2025-08-24,3400.0,1,Cancelled,CASH,,6,2025,August,Monday,2025-08,20400.0,0.0,Adult,Premium,1
+HB0332,Priya S,29.0,Chennai,Deluxe,2025-05-16,2025-05-17,3700.0,1,Cancelled,CASH,,1,2025,May,Friday,2025-05,3700.0,0.0,Young Adult,Premium,1
+HB0141,Divya P,59.0,Kochi,Deluxe,2025-12-25,2026-01-01,3400.0,4,Completed,UPI,2.0,7,2025,December,Thursday,2025-12,23800.0,23800.0,Middle Aged,Premium,0
+HB0073,Rahul K,57.0,Mumbai,Standard,2025-06-18,2025-06-22,1800.0,1,Completed,CASH,1.0,4,2025,June,Wednesday,2025-06,7200.0,7200.0,Middle Aged,Budget,0
+HB0401,Kiran S,48.0,Hyderabad,Standard,2025-12-31,2026-01-03,2200.0,4,Completed,CARD,1.0,3,2025,December,Wednesday,2025-12,6600.0,6600.0,Middle Aged,Budget,0
+HB0488,Divya S,22.0,Chennai,Standard,2025-07-13,2025-07-21,2200.0,3,Completed,UPI,4.0,8,2025,July,Sunday,2025-07,17600.0,17600.0,Young Adult,Budget,0
+HB0226,Arun R,75.0,Chennai,Standard,2025-04-22,2025-04-26,2000.0,2,Completed,CASH,3.0,4,2025,April,Tuesday,2025-04,8000.0,8000.0,Senior,Budget,0
+HB0178,Kiran K,62.0,Kochi,Deluxe,2025-02-28,2025-03-05,3500.0,2,Cancelled,CARD,,5,2025,February,Friday,2025-02,17500.0,0.0,Senior,Premium,1
+HB0404,Divya K,18.0,Mumbai,Standard,2025-12-21,2025-12-27,2000.0,4,Completed,CASH,3.0,6,2025,December,Sunday,2025-12,12000.0,12000.0,Young Adult,Budget,0
+HB0069,Divya M,61.0,Kochi,Standard,2025-01-28,2025-01-31,1700.0,2,Completed,UPI,1.0,3,2025,January,Tuesday,2025-01,5100.0,5100.0,Senior,Budget,0
+HB0156,Meera S,45.0,Chennai,Suite,2025-08-30,2025-09-01,6300.0,1,Completed,CARD,5.0,2,2025,August,Saturday,2025-08,12600.0,12600.0,Middle Aged,Premium,0
+HB0056,Vijay P,43.0,Hyderabad,Standard,2025-01-16,2025-01-18,2300.0,3,Completed,CASH,3.0,2,2025,January,Thursday,2025-01,4600.0,4600.0,Adult,Budget,0
+HB0406,Meera R,62.0,Mumbai,Standard,2025-07-02,2025-07-08,1900.0,1,Completed,CASH,1.0,6,2025,July,Wednesday,2025-07,11400.0,11400.0,Senior,Budget,0
+HB0299,Priya S,18.0,Bengaluru,Deluxe,2025-04-14,2025-04-18,3300.0,3,Cancelled,UPI,,4,2025,April,Monday,2025-04,13200.0,0.0,Young Adult,Premium,1
+HB0078,Ananya R,67.0,Delhi,Deluxe,2025-03-24,2025-03-26,3200.0,4,Completed,UPI,1.0,2,2025,March,Monday,2025-03,6400.0,6400.0,Senior,Budget,0
+HB0469,Divya M,52.0,Mumbai,Deluxe,2025-03-08,2025-03-09,3500.0,1,Completed,CARD,3.0,1,2025,March,Saturday,2025-03,3500.0,3500.0,Middle Aged,Premium,0
+HB0318,Kiran K,64.0,Hyderabad,Standard,2025-09-23,2025-09-26,1700.0,4,Completed,CASH,3.0,3,2025,September,Tuesday,2025-09,5100.0,5100.0,Senior,Budget,0
+HB0476,Rahul K,58.0,Chennai,Standard,2025-10-14,2025-10-21,2000.0,3,Cancelled,UPI,,7,2025,October,Tuesday,2025-10,14000.0,0.0,Middle Aged,Budget,1
+HB0091,Arun K,24.0,Kochi,Standard,2025-06-08,2025-06-14,2300.0,1,Completed,UPI,1.0,6,2025,June,Sunday,2025-06,13800.0,13800.0,Young Adult,Budget,0
+HB0239,Rahul P,56.0,Kochi,Deluxe,2025-04-23,2025-04-26,3800.0,1,Completed,CASH,,3,2025,April,Wednesday,2025-04,11400.0,11400.0,Middle Aged,Premium,0
+HB0486,Priya M,37.0,Hyderabad,Deluxe,2025-03-26,2025-03-27,3300.0,2,Completed,CASH,5.0,1,2025,March,Wednesday,2025-03,3300.0,3300.0,Adult,Premium,0
+HB0064,Vijay K,64.0,Delhi,Standard,2025-12-20,2025-12-22,2100.0,1,Completed,UPI,1.0,2,2025,December,Saturday,2025-12,4200.0,4200.0,Senior,Budget,0
+HB0458,Meera R,60.0,Bengaluru,Deluxe,2025-08-20,2025-08-23,3400.0,3,Completed,CARD,5.0,3,2025,August,Wednesday,2025-08,10200.0,10200.0,Senior,Premium,0
+HB0071,Priya R,64.0,Bengaluru,Suite,2025-10-18,2025-10-24,6300.0,4,Completed,UPI,5.0,6,2025,October,Saturday,2025-10,37800.0,37800.0,Senior,Premium,0
+HB0003,Arun K,36.0,Bengaluru,Standard,2025-08-27,2025-09-04,2100.0,1,Completed,CARD,3.0,8,2025,August,Wednesday,2025-08,16800.0,16800.0,Adult,Budget,0
+HB0288,Meera M,19.0,Kochi,Standard,2025-07-28,2025-07-29,2300.0,3,Completed,UPI,1.0,1,2025,July,Monday,2025-07,2300.0,2300.0,Young Adult,Budget,0
+HB0342,Kiran K,46.0,Hyderabad,Standard,2025-04-17,2025-04-18,2100.0,4,Completed,CASH,5.0,1,2025,April,Thursday,2025-04,2100.0,2100.0,Middle Aged,Budget,0
+HB0138,Meera S,46.0,Chennai,Suite,2025-01-12,2025-01-16,6100.0,2,Completed,CASH,1.0,4,2025,January,Sunday,2025-01,24400.0,24400.0,Middle Aged,Premium,0
+HB0250,Rahul M,70.0,Hyderabad,Deluxe,2025-01-16,2025-01-19,3500.0,1,Completed,UPI,3.0,3,2025,January,Thursday,2025-01,10500.0,10500.0,Senior,Premium,0
+HB0195,Priya K,40.0,Delhi,Standard,2025-12-17,2025-12-23,1900.0,3,Completed,UPI,1.0,6,2025,December,Wednesday,2025-12,11400.0,11400.0,Adult,Budget,0
+HB0173,Rahul R,52.0,Delhi,Standard,2025-10-09,2025-10-11,2300.0,4,Completed,CASH,2.0,2,2025,October,Thursday,2025-10,4600.0,4600.0,Middle Aged,Budget,0
+HB0083,Priya R,29.0,Kochi,Deluxe,2025-02-28,2025-03-02,3200.0,3,Completed,UPI,,2,2025,February,Friday,2025-02,6400.0,6400.0,Young Adult,Budget,0
+HB0454,Divya M,44.0,Kochi,Suite,2025-01-10,2025-01-12,6000.0,3,Completed,CASH,5.0,2,2025,January,Friday,2025-01,12000.0,12000.0,Adult,Premium,0
+HB0319,Meera R,54.0,Mumbai,Standard,2025-12-09,2025-12-14,2200.0,2,Completed,CARD,4.0,5,2025,December,Tuesday,2025-12,11000.0,11000.0,Middle Aged,Budget,0
+HB0034,Ananya M,75.0,Chennai,Standard,2025-07-22,2025-07-29,1800.0,2,Completed,CASH,1.0,7,2025,July,Tuesday,2025-07,12600.0,12600.0,Senior,Budget,0
+HB0427,Arun M,47.0,Chennai,Suite,2025-11-12,2025-11-16,6200.0,3,Completed,CASH,2.0,4,2025,November,Wednesday,2025-11,24800.0,24800.0,Middle Aged,Premium,0
+HB0228,Divya P,48.0,Delhi,Deluxe,2025-07-31,2025-08-08,3700.0,1,Completed,CARD,3.0,8,2025,July,Thursday,2025-07,29600.0,29600.0,Middle Aged,Premium,0
+HB0001,Kiran K,47.0,Chennai,Deluxe,2025-02-02,2025-02-08,3300.0,4,Completed,CARD,1.0,6,2025,February,Sunday,2025-02,19800.0,19800.0,Middle Aged,Premium,0
+HB0012,Priya R,51.0,Mumbai,Deluxe,2025-12-23,2025-12-28,3200.0,4,Completed,CASH,5.0,5,2025,December,Tuesday,2025-12,16000.0,16000.0,Middle Aged,Budget,0
+HB0238,Arun R,48.0,Bengaluru,Standard,2025-06-07,2025-06-10,2200.0,4,Completed,UPI,1.0,3,2025,June,Saturday,2025-06,6600.0,6600.0,Middle Aged,Budget,0
+HB0023,Ananya S,66.0,Delhi,Standard,2025-03-08,2025-03-13,2100.0,4,Completed,UPI,1.0,5,2025,March,Saturday,2025-03,10500.0,10500.0,Senior,Budget,0
+HB0105,Kiran P,71.0,Bengaluru,Standard,2025-10-18,2025-10-20,1700.0,3,Completed,CASH,3.0,2,2025,October,Saturday,2025-10,3400.0,3400.0,Senior,Budget,0
+HB0297,Kiran S,57.0,Hyderabad,Standard,2025-11-07,2025-11-12,1700.0,4,Completed,UPI,1.0,5,2025,November,Friday,2025-11,8500.0,8500.0,Middle Aged,Budget,0
+HB0102,Priya P,53.0,Mumbai,Standard,2025-03-14,2025-03-22,2000.0,4,Completed,CASH,5.0,8,2025,March,Friday,2025-03,16000.0,16000.0,Middle Aged,Budget,0
+HB0080,Kiran K,22.0,Kochi,Standard,2025-09-02,2025-09-05,2000.0,2,Completed,CARD,3.0,3,2025,September,Tuesday,2025-09,6000.0,6000.0,Young Adult,Budget,0
+HB0430,Priya R,60.0,Mumbai,Standard,2025-09-19,2025-09-21,2300.0,2,Completed,UPI,4.0,2,2025,September,Friday,2025-09,4600.0,4600.0,Senior,Budget,0
+HB0432,Arun P,22.0,Bengaluru,Standard,2025-09-27,2025-10-03,1800.0,3,Completed,CASH,4.0,6,2025,September,Saturday,2025-09,10800.0,10800.0,Young Adult,Budget,0
+HB0019,Divya R,57.0,Chennai,Standard,2025-11-03,2025-11-09,2200.0,3,Completed,CASH,1.0,6,2025,November,Monday,2025-11,13200.0,13200.0,Middle Aged,Budget,0
+HB0177,Arun K,39.0,Chennai,Standard,2025-09-19,2025-09-24,1800.0,3,Completed,CASH,5.0,5,2025,September,Friday,2025-09,9000.0,9000.0,Adult,Budget,0
+HB0232,Vijay K,67.0,Mumbai,Standard,2025-11-09,2025-11-15,2000.0,1,Cancelled,CARD,,6,2025,November,Sunday,2025-11,12000.0,0.0,Senior,Budget,1
+HB0378,Priya K,32.0,Chennai,Standard,2025-09-30,2025-10-04,1800.0,1,Completed,UPI,1.0,4,2025,September,Tuesday,2025-09,7200.0,7200.0,Adult,Budget,0
+HB0133,Priya R,20.0,Kochi,Deluxe,2025-02-03,2025-02-06,3500.0,3,Pending,CASH,,3,2025,February,Monday,2025-02,10500.0,0.0,Young Adult,Premium,0
+HB0040,Vijay R,65.0,Hyderabad,Standard,2025-08-19,2025-08-26,1800.0,4,Completed,UPI,1.0,7,2025,August,Tuesday,2025-08,12600.0,12600.0,Senior,Budget,0
+HB0465,Ananya S,29.0,Hyderabad,Deluxe,2025-01-03,2025-01-11,3300.0,3,Completed,UPI,1.0,8,2025,January,Friday,2025-01,26400.0,26400.0,Young Adult,Premium,0
+HB0047,Meera K,41.0,Hyderabad,Suite,2025-06-12,2025-06-17,6200.0,1,Completed,UPI,4.0,5,2025,June,Thursday,2025-06,31000.0,31000.0,Adult,Premium,0
+HB0358,Meera S,19.0,Chennai,Standard,2025-11-22,2025-11-28,2200.0,2,Completed,UPI,5.0,6,2025,November,Saturday,2025-11,13200.0,13200.0,Young Adult,Budget,0
+HB0278,Ananya R,67.0,Kochi,Suite,2025-10-13,2025-10-19,6200.0,1,Completed,CASH,3.0,6,2025,October,Monday,2025-10,37200.0,37200.0,Senior,Premium,0
+HB0363,Meera M,32.0,Hyderabad,Suite,2025-03-23,2025-03-31,6100.0,3,Completed,CASH,1.0,8,2025,March,Sunday,2025-03,48800.0,48800.0,Adult,Premium,0
+HB0094,Priya R,50.0,Hyderabad,Deluxe,2025-05-22,2025-05-28,3800.0,3,Completed,CARD,4.0,6,2025,May,Thursday,2025-05,22800.0,22800.0,Middle Aged,Premium,0
+HB0447,Ananya K,19.0,Chennai,Deluxe,2025-04-25,2025-04-28,3600.0,2,Completed,UPI,3.0,3,2025,April,Friday,2025-04,10800.0,10800.0,Young Adult,Premium,0
+HB0204,Meera P,70.0,Bengaluru,Standard,2025-09-13,2025-09-20,2100.0,2,Completed,UPI,1.0,7,2025,September,Saturday,2025-09,14700.0,14700.0,Senior,Budget,0
+HB0451,Ananya P,39.0,Mumbai,Standard,2025-12-17,2025-12-20,1800.0,2,Completed,CASH,4.0,3,2025,December,Wednesday,2025-12,5400.0,5400.0,Adult,Budget,0
+HB0149,Ananya R,75.0,Mumbai,Standard,2025-10-27,2025-10-30,1900.0,4,Completed,UPI,3.0,3,2025,October,Monday,2025-10,5700.0,5700.0,Senior,Budget,0
+HB0221,Kiran P,55.0,Bengaluru,Standard,2025-02-16,2025-02-21,1900.0,4,Completed,UPI,5.0,5,2025,February,Sunday,2025-02,9500.0,9500.0,Middle Aged,Budget,0
+HB0070,Priya P,32.0,Bengaluru,Suite,2025-06-21,2025-06-23,6300.0,1,Completed,CASH,1.0,2,2025,June,Saturday,2025-06,12600.0,12600.0,Adult,Premium,0
+HB0254,Meera R,33.0,Hyderabad,Deluxe,2025-05-01,2025-05-08,3500.0,2,Completed,CARD,1.0,7,2025,May,Thursday,2025-05,24500.0,24500.0,Adult,Premium,0
+HB0399,Priya P,35.0,Bengaluru,Deluxe,2025-04-13,2025-04-20,3800.0,3,Completed,CARD,5.0,7,2025,April,Sunday,2025-04,26600.0,26600.0,Adult,Premium,0
+HB0168,Rahul R,28.0,Chennai,Deluxe,2025-03-02,2025-03-04,3300.0,4,Completed,CASH,2.0,2,2025,March,Sunday,2025-03,6600.0,6600.0,Young Adult,Premium,0
+HB0276,Ananya K,28.0,Kochi,Standard,2025-06-26,2025-06-27,1800.0,4,Completed,UPI,5.0,1,2025,June,Thursday,2025-06,1800.0,1800.0,Young Adult,Budget,0
+HB0321,Rahul R,25.0,Delhi,Standard,2025-04-28,2025-05-03,1900.0,3,Cancelled,CASH,,5,2025,April,Monday,2025-04,9500.0,0.0,Young Adult,Budget,1
+HB0330,Kiran P,26.0,Mumbai,Standard,2025-07-22,2025-07-26,2000.0,2,Completed,CARD,2.0,4,2025,July,Tuesday,2025-07,8000.0,8000.0,Young Adult,Budget,0
+HB0174,Ananya S,18.0,Hyderabad,Standard,2025-09-21,2025-09-28,1900.0,3,Completed,UPI,3.0,7,2025,September,Sunday,2025-09,13300.0,13300.0,Young Adult,Budget,0
+HB0273,Priya P,48.0,Mumbai,Standard,2025-02-25,2025-02-27,1800.0,2,Pending,CARD,,2,2025,February,Tuesday,2025-02,3600.0,0.0,Middle Aged,Budget,0
+HB0496,Arun M,37.0,Delhi,Standard,2025-05-31,2025-06-02,1800.0,1,Completed,CASH,4.0,2,2025,May,Saturday,2025-05,3600.0,3600.0,Adult,Budget,0
+HB0183,Arun K,30.0,Bengaluru,Deluxe,2025-07-01,2025-07-07,3600.0,2,Completed,UPI,4.0,6,2025,July,Tuesday,2025-07,21600.0,21600.0,Adult,Premium,0
+HB0269,Ananya K,64.0,Bengaluru,Standard,2025-08-12,2025-08-13,2100.0,2,Completed,UPI,3.0,1,2025,August,Tuesday,2025-08,2100.0,2100.0,Senior,Budget,0
+HB0353,Divya M,24.0,Delhi,Suite,2025-04-20,2025-04-21,5700.0,2,Cancelled,UPI,,1,2025,April,Sunday,2025-04,5700.0,0.0,Young Adult,Premium,1
+HB0118,Rahul K,41.0,Bengaluru,Deluxe,2025-02-21,2025-02-26,3500.0,1,Cancelled,UPI,,5,2025,February,Friday,2025-02,17500.0,0.0,Adult,Premium,1
+HB0394,Priya S,29.0,Bengaluru,Standard,2025-08-07,2025-08-08,2200.0,2,Cancelled,CARD,,1,2025,August,Thursday,2025-08,2200.0,0.0,Young Adult,Budget,1
+HB0333,Priya R,64.0,Mumbai,Standard,2025-04-24,2025-04-28,1900.0,4,Cancelled,UPI,,4,2025,April,Thursday,2025-04,7600.0,0.0,Senior,Budget,1
+HB0456,Arun P,72.0,Bengaluru,Deluxe,2025-07-22,2025-07-24,3200.0,3,Completed,UPI,5.0,2,2025,July,Tuesday,2025-07,6400.0,6400.0,Senior,Budget,0
+HB0445,Divya M,25.0,Kochi,Suite,2025-07-05,2025-07-06,5800.0,2,Cancelled,UPI,,1,2025,July,Saturday,2025-07,5800.0,0.0,Young Adult,Premium,1
+HB0357,Divya P,38.0,Mumbai,Suite,2025-02-25,2025-03-04,6100.0,2,Completed,CASH,4.0,7,2025,February,Tuesday,2025-02,42700.0,42700.0,Adult,Premium,0
+HB0087,Ananya K,44.0,Chennai,Standard,2025-02-05,2025-02-07,2200.0,1,Cancelled,CARD,,2,2025,February,Wednesday,2025-02,4400.0,0.0,Adult,Budget,1
+HB0439,Meera R,59.0,Hyderabad,Deluxe,2025-01-30,2025-02-02,3400.0,4,Completed,UPI,4.0,3,2025,January,Thursday,2025-01,10200.0,10200.0,Middle Aged,Premium,0
+HB0076,Vijay P,57.0,Bengaluru,Deluxe,2025-06-23,2025-06-30,3400.0,3,Completed,UPI,3.0,7,2025,June,Monday,2025-06,23800.0,23800.0,Middle Aged,Premium,0
+HB0452,Priya P,30.0,Chennai,Standard,2025-12-04,2025-12-05,2200.0,4,Completed,CASH,3.0,1,2025,December,Thursday,2025-12,2200.0,2200.0,Adult,Budget,0
+HB0016,Vijay P,74.0,Bengaluru,Standard,2025-10-14,2025-10-21,2000.0,3,Completed,UPI,2.0,7,2025,October,Tuesday,2025-10,14000.0,14000.0,Senior,Budget,0
+HB0211,Divya M,38.0,Bengaluru,Deluxe,2025-04-06,2025-04-09,3200.0,2,Completed,UPI,2.0,3,2025,April,Sunday,2025-04,9600.0,9600.0,Adult,Budget,0
+HB0181,Priya P,59.0,Delhi,Suite,2025-12-09,2025-12-12,6200.0,1,Completed,CARD,1.0,3,2025,December,Tuesday,2025-12,18600.0,18600.0,Middle Aged,Premium,0
+HB0398,Priya M,19.0,Chennai,Deluxe,2025-03-13,2025-03-18,3400.0,4,Cancelled,UPI,,5,2025,March,Thursday,2025-03,17000.0,0.0,Young Adult,Premium,1
+HB0020,Meera R,71.0,Kochi,Standard,2025-06-14,2025-06-18,2100.0,3,Completed,CASH,1.0,4,2025,June,Saturday,2025-06,8400.0,8400.0,Senior,Budget,0
+HB0341,Priya K,68.0,Bengaluru,Suite,2025-08-20,2025-08-27,5900.0,4,Completed,UPI,2.0,7,2025,August,Wednesday,2025-08,41300.0,41300.0,Senior,Premium,0
+HB0057,Priya R,58.0,Mumbai,Standard,2025-07-19,2025-07-21,2300.0,1,Completed,UPI,1.0,2,2025,July,Saturday,2025-07,4600.0,4600.0,Middle Aged,Budget,0
+HB0279,Ananya K,75.0,Kochi,Deluxe,2025-01-24,2025-01-25,3400.0,3,Completed,UPI,1.0,1,2025,January,Friday,2025-01,3400.0,3400.0,Senior,Premium,0
+HB0468,Priya M,32.0,Mumbai,Standard,2025-08-06,2025-08-09,1900.0,3,Completed,UPI,3.0,3,2025,August,Wednesday,2025-08,5700.0,5700.0,Adult,Budget,0
+HB0155,Ananya K,56.0,Chennai,Suite,2025-06-08,2025-06-09,6200.0,1,Pending,UPI,,1,2025,June,Sunday,2025-06,6200.0,0.0,Middle Aged,Premium,0
+HB0026,Kiran S,30.0,Bengaluru,Standard,2025-08-24,2025-08-28,1700.0,1,Cancelled,CASH,,4,2025,August,Sunday,2025-08,6800.0,0.0,Adult,Budget,1
+HB0266,Kiran S,41.0,Mumbai,Standard,2025-08-01,2025-08-03,2300.0,3,Completed,UPI,5.0,2,2025,August,Friday,2025-08,4600.0,4600.0,Adult,Budget,0
+HB0043,Divya R,22.0,Kochi,Suite,2025-09-13,2025-09-21,5900.0,3,Completed,CARD,2.0,8,2025,September,Saturday,2025-09,47200.0,47200.0,Young Adult,Premium,0
+HB0313,Rahul P,57.0,Hyderabad,Deluxe,2025-02-13,2025-02-18,3300.0,2,Completed,UPI,3.0,5,2025,February,Thursday,2025-02,16500.0,16500.0,Middle Aged,Premium,0
+HB0413,Rahul M,29.0,Hyderabad,Standard,2025-04-12,2025-04-13,2000.0,3,Cancelled,UPI,,1,2025,April,Saturday,2025-04,2000.0,0.0,Young Adult,Budget,1
+HB0457,Priya K,48.0,Delhi,Deluxe,2025-02-24,2025-02-26,3300.0,1,Completed,UPI,1.0,2,2025,February,Monday,2025-02,6600.0,6600.0,Middle Aged,Premium,0
+HB0285,Priya K,75.0,Bengaluru,Standard,2025-06-11,2025-06-18,2300.0,3,Completed,CARD,2.0,7,2025,June,Wednesday,2025-06,16100.0,16100.0,Senior,Budget,0
+HB0127,Meera M,62.0,Bengaluru,Suite,2025-01-29,2025-01-30,5800.0,2,Completed,UPI,4.0,1,2025,January,Wednesday,2025-01,5800.0,5800.0,Senior,Premium,0
+HB0335,Ananya M,26.0,Mumbai,Suite,2025-06-17,2025-06-25,6100.0,2,Pending,UPI,,8,2025,June,Tuesday,2025-06,48800.0,0.0,Young Adult,Premium,0
+HB0032,Kiran R,22.0,Delhi,Standard,2025-03-24,2025-03-26,2200.0,4,Cancelled,CASH,,2,2025,March,Monday,2025-03,4400.0,0.0,Young Adult,Budget,1
+HB0114,Priya K,22.0,Mumbai,Standard,2025-06-17,2025-06-22,1700.0,2,Completed,CARD,1.0,5,2025,June,Tuesday,2025-06,8500.0,8500.0,Young Adult,Budget,0
+HB0256,Divya R,36.0,Chennai,Deluxe,2025-02-22,2025-02-27,3400.0,2,Completed,UPI,5.0,5,2025,February,Saturday,2025-02,17000.0,17000.0,Adult,Premium,0
+HB0219,Ananya M,57.0,Delhi,Standard,2025-06-13,2025-06-17,1700.0,1,Completed,UPI,1.0,4,2025,June,Friday,2025-06,6800.0,6800.0,Middle Aged,Budget,0
+HB0417,Priya P,21.0,Hyderabad,Deluxe,2025-12-20,2025-12-21,3400.0,2,Cancelled,UPI,,1,2025,December,Saturday,2025-12,3400.0,0.0,Young Adult,Premium,1
+HB0058,Arun M,38.0,Delhi,Deluxe,2025-02-26,2025-03-05,3700.0,2,Completed,CARD,2.0,7,2025,February,Wednesday,2025-02,25900.0,25900.0,Adult,Premium,0
+HB0397,Priya S,48.0,Chennai,Standard,2025-01-17,2025-01-24,2300.0,1,Completed,UNKNOWN,2.0,7,2025,January,Friday,2025-01,16100.0,16100.0,Middle Aged,Budget,0
+HB0025,Rahul K,34.0,Hyderabad,Deluxe,2025-10-13,2025-10-20,3800.0,3,Completed,CARD,,7,2025,October,Monday,2025-10,26600.0,26600.0,Adult,Premium,0
+HB0018,Ananya P,70.0,Bengaluru,Standard,2025-02-16,2025-02-17,2000.0,3,Completed,UPI,3.0,1,2025,February,Sunday,2025-02,2000.0,2000.0,Senior,Budget,0
+HB0193,Divya K,29.0,Kochi,Deluxe,2025-08-10,2025-08-18,3500.0,4,Completed,UPI,5.0,8,2025,August,Sunday,2025-08,28000.0,28000.0,Young Adult,Premium,0
+HB0067,Vijay R,42.0,Mumbai,Standard,2025-11-27,2025-12-03,2000.0,1,Cancelled,CARD,,6,2025,November,Thursday,2025-11,12000.0,0.0,Adult,Budget,1
+HB0287,Priya M,28.0,Kochi,Deluxe,2025-02-28,2025-03-05,3400.0,3,Completed,UPI,4.0,5,2025,February,Friday,2025-02,17000.0,17000.0,Young Adult,Premium,0
+HB0423,Meera M,45.0,Kochi,Suite,2025-10-07,2025-10-12,5700.0,3,Completed,UPI,3.0,5,2025,October,Tuesday,2025-10,28500.0,28500.0,Middle Aged,Premium,0
+HB0095,Kiran P,32.0,Mumbai,Deluxe,2025-11-24,2025-11-29,3500.0,4,Completed,UPI,5.0,5,2025,November,Monday,2025-11,17500.0,17500.0,Adult,Premium,0
+HB0312,Rahul M,43.0,Mumbai,Standard,2025-09-03,2025-09-05,2300.0,3,Completed,UPI,5.0,2,2025,September,Wednesday,2025-09,4600.0,4600.0,Adult,Budget,0
+HB0369,Divya P,30.0,Mumbai,Standard,2025-01-09,2025-01-17,2100.0,4,Completed,UPI,4.0,8,2025,January,Thursday,2025-01,16800.0,16800.0,Adult,Budget,0
+HB0024,Ananya R,27.0,Chennai,Deluxe,2025-12-05,2025-12-13,3400.0,4,Cancelled,CASH,,8,2025,December,Friday,2025-12,27200.0,0.0,Young Adult,Premium,1
+HB0272,Divya R,37.0,Delhi,Standard,2025-01-09,2025-01-16,2000.0,1,Completed,CASH,4.0,7,2025,January,Thursday,2025-01,14000.0,14000.0,Adult,Budget,0
+HB0300,Priya S,21.0,Bengaluru,Standard,2025-01-08,2025-01-13,2200.0,2,Completed,UPI,4.0,5,2025,January,Wednesday,2025-01,11000.0,11000.0,Young Adult,Budget,0
+HB0374,Ananya K,45.0,Kochi,Standard,2025-05-17,2025-05-22,2000.0,2,Completed,CASH,2.0,5,2025,May,Saturday,2025-05,10000.0,10000.0,Middle Aged,Budget,0
+HB0006,Priya P,69.0,Mumbai,Deluxe,2025-11-10,2025-11-14,3800.0,4,Completed,UPI,2.0,4,2025,November,Monday,2025-11,15200.0,15200.0,Senior,Premium,0
+HB0117,Vijay S,20.0,Bengaluru,Deluxe,2025-01-14,2025-01-17,3300.0,4,Cancelled,CASH,,3,2025,January,Tuesday,2025-01,9900.0,0.0,Young Adult,Premium,1
+HB0046,Arun S,54.0,Bengaluru,Suite,2025-12-21,2025-12-28,5900.0,4,Completed,CARD,4.0,7,2025,December,Sunday,2025-12,41300.0,41300.0,Middle Aged,Premium,0
+HB0186,Divya P,26.0,Delhi,Standard,2025-06-12,2025-06-18,2100.0,2,Completed,CASH,1.0,6,2025,June,Thursday,2025-06,12600.0,12600.0,Young Adult,Budget,0
+HB0017,Vijay K,27.0,Chennai,Standard,2025-07-07,2025-07-10,1700.0,3,Completed,UPI,2.0,3,2025,July,Monday,2025-07,5100.0,5100.0,Young Adult,Budget,0
+HB0478,Ananya P,75.0,Hyderabad,Standard,2025-01-07,2025-01-08,2100.0,1,Completed,CARD,2.0,1,2025,January,Tuesday,2025-01,2100.0,2100.0,Senior,Budget,0
+HB0368,Meera R,65.0,Bengaluru,Standard,2025-04-26,2025-04-29,2100.0,4,Cancelled,UPI,,3,2025,April,Saturday,2025-04,6300.0,0.0,Senior,Budget,1
+HB0004,Rahul M,47.0,Hyderabad,Standard,2025-06-10,2025-06-17,2100.0,3,Completed,CARD,3.0,7,2025,June,Tuesday,2025-06,14700.0,14700.0,Middle Aged,Budget,0
+HB0235,Kiran M,36.0,Chennai,Standard,2025-06-29,2025-07-06,1900.0,3,Completed,CASH,2.0,7,2025,June,Sunday,2025-06,13300.0,13300.0,Adult,Budget,0
+HB0385,Priya P,27.0,Hyderabad,Standard,2025-01-12,2025-01-13,1700.0,1,Pending,UPI,,1,2025,January,Sunday,2025-01,1700.0,0.0,Young Adult,Budget,0
+HB0061,Ananya S,21.0,Bengaluru,Standard,2025-12-03,2025-12-07,2000.0,2,Completed,CARD,4.0,4,2025,December,Wednesday,2025-12,8000.0,8000.0,Young Adult,Budget,0
+HB0111,Kiran M,50.0,Bengaluru,Suite,2025-04-12,2025-04-13,6000.0,2,Completed,CASH,2.0,1,2025,April,Saturday,2025-04,6000.0,6000.0,Middle Aged,Premium,0
+HB0410,Divya K,70.0,Chennai,Standard,2025-01-06,2025-01-11,2100.0,3,Cancelled,CASH,,5,2025,January,Monday,2025-01,10500.0,0.0,Senior,Budget,1
+HB0421,Meera S,72.0,Kochi,Standard,2025-12-05,2025-12-13,2200.0,1,Completed,CARD,2.0,8,2025,December,Friday,2025-12,17600.0,17600.0,Senior,Budget,0
+HB0030,Arun R,24.0,Hyderabad,Suite,2025-06-11,2025-06-16,5800.0,1,Cancelled,UPI,,5,2025,June,Wednesday,2025-06,29000.0,0.0,Young Adult,Premium,1
+HB0275,Priya M,42.0,Bengaluru,Standard,2025-06-02,2025-06-05,2100.0,2,Completed,CARD,5.0,3,2025,June,Monday,2025-06,6300.0,6300.0,Adult,Budget,0
+HB0303,Kiran S,64.0,Unknown,Standard,2025-01-04,2025-01-06,2000.0,2,Completed,UPI,3.0,2,2025,January,Saturday,2025-01,4000.0,4000.0,Senior,Budget,0
+HB0027,Priya K,25.0,Chennai,Standard,2025-05-27,2025-05-28,1800.0,3,Completed,CARD,1.0,1,2025,May,Tuesday,2025-05,1800.0,1800.0,Young Adult,Budget,0
+HB0008,Arun P,65.0,Delhi,Standard,2025-09-12,2025-09-17,2200.0,1,Pending,CASH,,5,2025,September,Friday,2025-09,11000.0,0.0,Senior,Budget,0
+HB0182,Ananya M,19.0,Hyderabad,Deluxe,2025-02-25,2025-02-27,3700.0,4,Completed,CASH,2.0,2,2025,February,Tuesday,2025-02,7400.0,7400.0,Young Adult,Premium,0
+HB0395,Priya K,53.0,Delhi,Deluxe,2025-09-20,2025-09-24,3500.0,3,Completed,CARD,4.0,4,2025,September,Saturday,2025-09,14000.0,14000.0,Middle Aged,Premium,0
+HB0109,Rahul M,53.0,Delhi,Standard,2025-06-22,2025-06-29,1900.0,3,Completed,CARD,1.0,7,2025,June,Sunday,2025-06,13300.0,13300.0,Middle Aged,Budget,0
+HB0038,Ananya S,25.0,Delhi,Standard,2025-10-30,2025-11-05,2000.0,4,Completed,UPI,5.0,6,2025,October,Thursday,2025-10,12000.0,12000.0,Young Adult,Budget,0
+HB0158,Priya K,71.0,Chennai,Deluxe,2025-07-23,2025-07-28,3200.0,4,Completed,CARD,3.0,5,2025,July,Wednesday,2025-07,16000.0,16000.0,Senior,Budget,0
+HB0482,Ananya K,23.0,Chennai,Standard,2025-10-30,2025-11-07,1700.0,4,Completed,CASH,3.0,8,2025,October,Thursday,2025-10,13600.0,13600.0,Young Adult,Budget,0
+HB0119,Meera K,43.0,Chennai,Standard,2025-03-31,2025-04-06,2300.0,4,Completed,CARD,2.0,6,2025,March,Monday,2025-03,13800.0,13800.0,Adult,Budget,0
+HB0115,Meera R,61.0,Chennai,Deluxe,2025-07-04,2025-07-09,3300.0,3,Completed,UPI,2.0,5,2025,July,Friday,2025-07,16500.0,16500.0,Senior,Premium,0
+HB0267,Meera K,57.0,Hyderabad,Standard,2025-06-13,2025-06-18,2000.0,2,Completed,CASH,4.0,5,2025,June,Friday,2025-06,10000.0,10000.0,Middle Aged,Budget,0
+HB0176,Priya S,43.0,Hyderabad,Deluxe,2025-06-18,2025-06-21,3300.0,2,Completed,CARD,5.0,3,2025,June,Wednesday,2025-06,9900.0,9900.0,Adult,Premium,0
+HB0422,Arun M,53.0,Mumbai,Deluxe,2025-09-11,2025-09-18,3500.0,4,Completed,CARD,3.0,7,2025,September,Thursday,2025-09,24500.0,24500.0,Middle Aged,Premium,0
+HB0350,Vijay S,31.0,Hyderabad,Deluxe,2025-03-02,2025-03-10,3600.0,1,Completed,CASH,1.0,8,2025,March,Sunday,2025-03,28800.0,28800.0,Adult,Premium,0
+HB0145,Arun P,73.0,Bengaluru,Standard,2025-12-29,2025-12-30,2100.0,3,Cancelled,UPI,,1,2025,December,Monday,2025-12,2100.0,0.0,Senior,Budget,1
+HB0381,Rahul R,68.0,Mumbai,Suite,2025-01-02,2025-01-06,5800.0,1,Pending,UPI,,4,2025,January,Thursday,2025-01,23200.0,0.0,Senior,Premium,0
+HB0392,Vijay K,71.0,Kochi,Deluxe,2025-03-07,2025-03-12,3300.0,2,Cancelled,CARD,,5,2025,March,Friday,2025-03,16500.0,0.0,Senior,Premium,1
+HB0212,Arun R,75.0,Kochi,Standard,2025-09-19,2025-09-26,1800.0,4,Completed,CASH,2.0,7,2025,September,Friday,2025-09,12600.0,12600.0,Senior,Budget,0
+HB0322,Rahul R,18.0,Hyderabad,Deluxe,2025-02-09,2025-02-15,3700.0,3,Completed,CASH,4.0,6,2025,February,Sunday,2025-02,22200.0,22200.0,Young Adult,Premium,0
+HB0495,Rahul M,47.0,Chennai,Deluxe,2025-04-16,2025-04-22,3700.0,1,Completed,UPI,4.0,6,2025,April,Wednesday,2025-04,22200.0,22200.0,Middle Aged,Premium,0
+HB0375,Priya S,54.0,Chennai,Suite,2025-11-20,2025-11-22,6200.0,3,Completed,UPI,3.0,2,2025,November,Thursday,2025-11,12400.0,12400.0,Middle Aged,Premium,0
+HB0142,Ananya P,71.0,Mumbai,Standard,2025-03-20,2025-03-21,1700.0,2,Pending,UPI,,1,2025,March,Thursday,2025-03,1700.0,0.0,Senior,Budget,0
+HB0377,Priya S,58.0,Chennai,Deluxe,2025-09-26,2025-09-30,3300.0,4,Completed,UPI,3.0,4,2025,September,Friday,2025-09,13200.0,13200.0,Middle Aged,Premium,0
+HB0068,Arun K,26.0,Hyderabad,Deluxe,2025-05-16,2025-05-22,3200.0,2,Completed,UPI,1.0,6,2025,May,Friday,2025-05,19200.0,19200.0,Young Adult,Budget,0
+HB0409,Kiran S,29.0,Chennai,Deluxe,2025-12-08,2025-12-15,3500.0,4,Completed,CARD,1.0,7,2025,December,Monday,2025-12,24500.0,24500.0,Young Adult,Premium,0
+HB0169,Vijay P,42.0,Delhi,Standard,2025-05-03,2025-05-09,1900.0,4,Completed,CASH,3.0,6,2025,May,Saturday,2025-05,11400.0,11400.0,Adult,Budget,0
+HB0434,Meera S,60.0,Bengaluru,Standard,2025-02-17,2025-02-24,2000.0,2,Completed,CARD,4.0,7,2025,February,Monday,2025-02,14000.0,14000.0,Senior,Budget,0
+HB0229,Arun R,37.0,Hyderabad,Deluxe,2025-07-19,2025-07-20,3200.0,2,Completed,UPI,1.0,1,2025,July,Saturday,2025-07,3200.0,3200.0,Adult,Budget,0
+HB0194,Vijay K,36.0,Bengaluru,Standard,2025-05-13,2025-05-20,1700.0,1,Completed,UPI,4.0,7,2025,May,Tuesday,2025-05,11900.0,11900.0,Adult,Budget,0
+HB0082,Priya R,62.0,Chennai,Standard,2025-06-09,2025-06-17,2000.0,4,Completed,CARD,2.0,8,2025,June,Monday,2025-06,16000.0,16000.0,Senior,Budget,0
+HB0110,Meera K,57.0,Chennai,Deluxe,2025-09-15,2025-09-19,3300.0,1,Completed,CARD,4.0,4,2025,September,Monday,2025-09,13200.0,13200.0,Middle Aged,Premium,0
+HB0429,Arun P,56.0,Kochi,Standard,2025-01-10,2025-01-12,1700.0,1,Completed,CASH,4.0,2,2025,January,Friday,2025-01,3400.0,3400.0,Middle Aged,Budget,0
+HB0146,Vijay K,48.0,Chennai,Standard,2025-11-08,2025-11-12,2200.0,1,Cancelled,CASH,,4,2025,November,Saturday,2025-11,8800.0,0.0,Middle Aged,Budget,1
+HB0093,Meera R,75.0,Hyderabad,Deluxe,2025-11-04,2025-11-05,3200.0,3,Completed,UPI,2.0,1,2025,November,Tuesday,2025-11,3200.0,3200.0,Senior,Budget,0
+HB0153,Priya P,41.0,Mumbai,Deluxe,2025-12-01,2025-12-04,3300.0,1,Completed,CARD,5.0,3,2025,December,Monday,2025-12,9900.0,9900.0,Adult,Premium,0
+HB0480,Ananya S,26.0,Delhi,Deluxe,2025-02-09,2025-02-14,3600.0,3,Completed,UPI,3.0,5,2025,February,Sunday,2025-02,18000.0,18000.0,Young Adult,Premium,0
+HB0249,Divya S,71.0,Mumbai,Standard,2025-10-15,2025-10-22,2300.0,4,Pending,UPI,,7,2025,October,Wednesday,2025-10,16100.0,0.0,Senior,Budget,0
+HB0084,Priya P,35.0,Kochi,Suite,2025-10-31,2025-11-06,6000.0,1,Completed,CASH,4.0,6,2025,October,Friday,2025-10,36000.0,36000.0,Adult,Premium,0
+HB0104,Kiran S,54.0,Bengaluru,Deluxe,2025-01-03,2025-01-10,3500.0,2,Cancelled,UPI,,7,2025,January,Friday,2025-01,24500.0,0.0,Middle Aged,Premium,1
+HB0166,Vijay M,44.0,Kochi,Standard,2025-10-25,2025-11-01,1700.0,2,Pending,CARD,,7,2025,October,Saturday,2025-10,11900.0,0.0,Adult,Budget,0
+HB0164,Divya P,73.0,Chennai,Suite,2025-05-29,2025-06-02,6200.0,2,Pending,UPI,,4,2025,May,Thursday,2025-05,24800.0,0.0,Senior,Premium,0
+HB0200,Ananya S,62.0,Chennai,Deluxe,2025-12-18,2025-12-19,3800.0,2,Completed,UPI,2.0,1,2025,December,Thursday,2025-12,3800.0,3800.0,Senior,Premium,0
+HB0246,Rahul M,75.0,Chennai,Deluxe,2025-01-31,2025-02-03,3300.0,1,Completed,UPI,5.0,3,2025,January,Friday,2025-01,9900.0,9900.0,Senior,Premium,0
+HB0075,Vijay S,73.0,Chennai,Deluxe,2025-09-08,2025-09-14,3300.0,3,Cancelled,CASH,,6,2025,September,Monday,2025-09,19800.0,0.0,Senior,Premium,1
+HB0317,Ananya K,44.0,Mumbai,Deluxe,2025-09-24,2025-10-01,3500.0,2,Completed,CASH,5.0,7,2025,September,Wednesday,2025-09,24500.0,24500.0,Adult,Premium,0
+HB0230,Meera R,55.0,Bengaluru,Standard,2025-03-06,2025-03-12,1800.0,2,Completed,CARD,2.0,6,2025,March,Thursday,2025-03,10800.0,10800.0,Middle Aged,Budget,0
+HB0485,Meera P,67.0,Hyderabad,Standard,2025-06-18,2025-06-20,2000.0,1,Completed,CASH,,2,2025,June,Wednesday,2025-06,4000.0,4000.0,Senior,Budget,0
+HB0120,Rahul S,23.0,Bengaluru,Suite,2025-02-11,2025-02-19,5700.0,1,Completed,UPI,1.0,8,2025,February,Tuesday,2025-02,45600.0,45600.0,Young Adult,Premium,0
+HB0387,Kiran R,22.0,Chennai,Deluxe,2025-01-25,2025-01-31,3300.0,4,Completed,CARD,5.0,6,2025,January,Saturday,2025-01,19800.0,19800.0,Young Adult,Premium,0
+HB0443,Ananya S,71.0,Kochi,Standard,2025-02-18,2025-02-25,2300.0,1,Cancelled,CARD,,7,2025,February,Tuesday,2025-02,16100.0,0.0,Senior,Budget,1
+HB0262,Rahul K,47.0,Chennai,Deluxe,2025-03-04,2025-03-11,3200.0,1,Completed,CARD,2.0,7,2025,March,Tuesday,2025-03,22400.0,22400.0,Middle Aged,Budget,0
+HB0365,Kiran P,54.0,Delhi,Standard,2025-02-12,2025-02-20,1800.0,4,Pending,CASH,,8,2025,February,Wednesday,2025-02,14400.0,0.0,Middle Aged,Budget,0
+HB0412,Ananya M,74.0,Delhi,Suite,2025-03-25,2025-03-30,6000.0,2,Completed,CARD,4.0,5,2025,March,Tuesday,2025-03,30000.0,30000.0,Senior,Premium,0
+HB0336,Kiran P,60.0,Hyderabad,Deluxe,2025-10-23,2025-10-28,3200.0,4,Completed,UPI,4.0,5,2025,October,Thursday,2025-10,16000.0,16000.0,Senior,Budget,0
+HB0263,Divya M,51.0,Chennai,Standard,2025-04-20,2025-04-21,2100.0,1,Completed,UPI,1.0,1,2025,April,Sunday,2025-04,2100.0,2100.0,Middle Aged,Budget,0
+HB0481,Rahul P,47.0,Hyderabad,Standard,2025-04-16,2025-04-24,2300.0,3,Completed,CARD,2.0,8,2025,April,Wednesday,2025-04,18400.0,18400.0,Middle Aged,Budget,0
+HB0419,Meera K,21.0,Kochi,Standard,2025-04-19,2025-04-26,2000.0,3,Cancelled,CASH,,7,2025,April,Saturday,2025-04,14000.0,0.0,Young Adult,Budget,1
+HB0281,Priya S,21.0,Hyderabad,Deluxe,2025-04-11,2025-04-18,3600.0,1,Completed,UPI,5.0,7,2025,April,Friday,2025-04,25200.0,25200.0,Young Adult,Premium,0
+HB0037,Kiran S,19.0,Kochi,Standard,2025-11-10,2025-11-11,2300.0,1,Cancelled,CARD,,1,2025,November,Monday,2025-11,2300.0,0.0,Young Adult,Budget,1
+HB0197,Divya P,35.0,Delhi,Suite,2025-05-06,2025-05-07,6300.0,1,Completed,CARD,5.0,1,2025,May,Tuesday,2025-05,6300.0,6300.0,Adult,Premium,0
+HB0140,Rahul K,53.0,Delhi,Suite,2025-06-09,2025-06-17,6300.0,4,Completed,CARD,2.0,8,2025,June,Monday,2025-06,50400.0,50400.0,Middle Aged,Premium,0
+HB0376,Divya M,52.0,Delhi,Standard,2025-02-04,2025-02-10,2100.0,1,Completed,CASH,2.0,6,2025,February,Tuesday,2025-02,12600.0,12600.0,Middle Aged,Budget,0
+HB0494,Divya P,34.0,Chennai,Standard,2025-08-09,2025-08-14,1800.0,3,Completed,UNKNOWN,4.0,5,2025,August,Saturday,2025-08,9000.0,9000.0,Adult,Budget,0
+HB0292,Divya S,28.0,Mumbai,Deluxe,2025-04-08,2025-04-16,3800.0,1,Completed,CARD,5.0,8,2025,April,Tuesday,2025-04,30400.0,30400.0,Young Adult,Premium,0
+HB0362,Ananya M,55.0,Kochi,Deluxe,2025-11-22,2025-11-29,3700.0,3,Completed,CASH,3.0,7,2025,November,Saturday,2025-11,25900.0,25900.0,Middle Aged,Premium,0
+HB0060,Kiran P,45.0,Delhi,Standard,2025-09-07,2025-09-13,2100.0,1,Pending,CARD,,6,2025,September,Sunday,2025-09,12600.0,0.0,Middle Aged,Budget,0
+HB0473,Vijay M,25.0,Hyderabad,Standard,2025-06-07,2025-06-14,2200.0,2,Cancelled,CARD,,7,2025,June,Saturday,2025-06,15400.0,0.0,Young Adult,Budget,1
+HB0112,Arun S,57.0,Hyderabad,Standard,2025-10-12,2025-10-15,2100.0,1,Completed,CARD,1.0,3,2025,October,Sunday,2025-10,6300.0,6300.0,Middle Aged,Budget,0
+HB0090,Meera S,70.0,Mumbai,Suite,2025-10-31,2025-11-03,6000.0,4,Completed,CASH,3.0,3,2025,October,Friday,2025-10,18000.0,18000.0,Senior,Premium,0
+HB0418,Arun S,67.0,Bengaluru,Suite,2025-02-14,2025-02-17,5800.0,1,Completed,UPI,1.0,3,2025,February,Friday,2025-02,17400.0,17400.0,Senior,Premium,0
+HB0007,Vijay M,66.0,Chennai,Deluxe,2025-02-01,2025-02-04,3500.0,1,Completed,UPI,5.0,3,2025,February,Saturday,2025-02,10500.0,10500.0,Senior,Premium,0
+HB0372,Vijay R,23.0,Chennai,Standard,2025-08-30,2025-09-07,2200.0,2,Completed,UPI,3.0,8,2025,August,Saturday,2025-08,17600.0,17600.0,Young Adult,Budget,0
+HB0355,Rahul S,45.0,Hyderabad,Suite,2025-12-20,2025-12-21,6200.0,2,Completed,CASH,5.0,1,2025,December,Saturday,2025-12,6200.0,6200.0,Middle Aged,Premium,0
+HB0347,Kiran K,62.0,Bengaluru,Deluxe,2025-12-28,2026-01-04,3500.0,1,Completed,CARD,1.0,7,2025,December,Sunday,2025-12,24500.0,24500.0,Senior,Premium,0
+HB0159,Kiran P,37.0,Chennai,Standard,2025-07-04,2025-07-08,1700.0,3,Completed,CASH,3.0,4,2025,July,Friday,2025-07,6800.0,6800.0,Adult,Budget,0
+HB0151,Ananya R,24.0,Chennai,Standard,2025-11-09,2025-11-13,1800.0,4,Completed,UPI,2.0,4,2025,November,Sunday,2025-11,7200.0,7200.0,Young Adult,Budget,0
+HB0393,Rahul R,43.0,Bengaluru,Standard,2025-05-15,2025-05-16,2200.0,1,Cancelled,UPI,,1,2025,May,Thursday,2025-05,2200.0,0.0,Adult,Budget,1
+HB0039,Divya R,48.0,Chennai,Deluxe,2025-04-12,2025-04-19,3800.0,4,Cancelled,CARD,,7,2025,April,Saturday,2025-04,26600.0,0.0,Middle Aged,Premium,1
+HB0323,Ananya R,47.0,Hyderabad,Standard,2025-08-13,2025-08-21,2100.0,4,Completed,UPI,5.0,8,2025,August,Wednesday,2025-08,16800.0,16800.0,Middle Aged,Budget,0
+HB0199,Kiran M,34.0,Mumbai,Standard,2025-05-04,2025-05-07,2000.0,3,Cancelled,UPI,,3,2025,May,Sunday,2025-05,6000.0,0.0,Adult,Budget,1
+HB0450,Arun M,28.0,Mumbai,Standard,2025-04-15,2025-04-18,1800.0,3,Completed,UPI,3.0,3,2025,April,Tuesday,2025-04,5400.0,5400.0,Young Adult,Budget,0
+HB0147,Kiran R,55.0,Hyderabad,Deluxe,2025-01-13,2025-01-19,3500.0,4,Completed,CARD,1.0,6,2025,January,Monday,2025-01,21000.0,21000.0,Middle Aged,Premium,0
+HB0405,Arun P,68.0,Chennai,Suite,2025-07-02,2025-07-04,5700.0,1,Completed,CASH,4.0,2,2025,July,Wednesday,2025-07,11400.0,11400.0,Senior,Premium,0
+HB0148,Arun P,52.0,Mumbai,Standard,2025-03-27,2025-03-28,2200.0,4,Completed,CASH,5.0,1,2025,March,Thursday,2025-03,2200.0,2200.0,Middle Aged,Budget,0
+HB0315,Meera M,40.0,Kochi,Deluxe,2025-03-31,2025-04-06,3400.0,3,Completed,CASH,2.0,6,2025,March,Monday,2025-03,20400.0,20400.0,Adult,Premium,0
+HB0490,Rahul M,45.0,Hyderabad,Standard,2025-08-10,2025-08-18,1900.0,3,Completed,UPI,1.0,8,2025,August,Sunday,2025-08,15200.0,15200.0,Middle Aged,Budget,0
+HB0124,Priya P,43.0,Chennai,Standard,2025-06-21,2025-06-22,2100.0,4,Completed,CARD,5.0,1,2025,June,Saturday,2025-06,2100.0,2100.0,Adult,Budget,0
+HB0403,Arun S,47.0,Hyderabad,Deluxe,2025-04-27,2025-05-02,3600.0,1,Completed,UPI,5.0,5,2025,April,Sunday,2025-04,18000.0,18000.0,Middle Aged,Premium,0
+HB0097,Vijay R,37.0,Delhi,Suite,2025-03-29,2025-04-06,6100.0,3,Completed,CASH,5.0,8,2025,March,Saturday,2025-03,48800.0,48800.0,Adult,Premium,0
+HB0144,Divya K,46.0,Hyderabad,Deluxe,2025-05-30,2025-05-31,3500.0,3,Completed,CASH,3.0,1,2025,May,Friday,2025-05,3500.0,3500.0,Middle Aged,Premium,0
+HB0240,Divya R,66.0,Chennai,Deluxe,2025-08-17,2025-08-22,3800.0,1,Cancelled,UPI,,5,2025,August,Sunday,2025-08,19000.0,0.0,Senior,Premium,1
+HB0407,Vijay S,59.0,Chennai,Suite,2025-06-08,2025-06-11,6200.0,2,Completed,CASH,1.0,3,2025,June,Sunday,2025-06,18600.0,18600.0,Middle Aged,Premium,0
+HB0098,Vijay S,50.0,Bengaluru,Standard,2025-09-07,2025-09-08,1900.0,3,Completed,CASH,3.0,1,2025,September,Sunday,2025-09,1900.0,1900.0,Middle Aged,Budget,0
+HB0361,Kiran S,49.0,Bengaluru,Deluxe,2025-11-05,2025-11-06,3600.0,3,Completed,CARD,4.0,1,2025,November,Wednesday,2025-11,3600.0,3600.0,Middle Aged,Premium,0
+HB0123,Priya R,37.0,Mumbai,Standard,2025-08-27,2025-09-03,2100.0,1,Pending,CASH,,7,2025,August,Wednesday,2025-08,14700.0,0.0,Adult,Budget,0
+HB0184,Divya K,51.0,Mumbai,Deluxe,2025-09-12,2025-09-13,3800.0,2,Cancelled,CASH,,1,2025,September,Friday,2025-09,3800.0,0.0,Middle Aged,Premium,1
+HB0203,Kiran P,32.0,Hyderabad,Deluxe,2025-06-30,2025-07-05,3700.0,2,Completed,UPI,3.0,5,2025,June,Monday,2025-06,18500.0,18500.0,Adult,Premium,0
+HB0247,Priya P,44.0,Chennai,Standard,2025-10-04,2025-10-11,2100.0,2,Completed,CASH,1.0,7,2025,October,Saturday,2025-10,14700.0,14700.0,Adult,Budget,0
+HB0483,Divya M,56.0,Mumbai,Standard,2025-04-02,2025-04-04,1900.0,4,Completed,CASH,5.0,2,2025,April,Wednesday,2025-04,3800.0,3800.0,Middle Aged,Budget,0
+HB0306,Meera M,67.0,Kochi,Standard,2025-02-21,2025-02-28,2200.0,1,Completed,CARD,3.0,7,2025,February,Friday,2025-02,15400.0,15400.0,Senior,Budget,0
+HB0308,Divya R,27.0,Kochi,Standard,2025-07-22,2025-07-30,2200.0,4,Completed,UPI,5.0,8,2025,July,Tuesday,2025-07,17600.0,17600.0,Young Adult,Budget,0
+HB0408,Rahul P,74.0,Chennai,Standard,2025-02-22,2025-03-01,2200.0,4,Completed,CARD,1.0,7,2025,February,Saturday,2025-02,15400.0,15400.0,Senior,Budget,0
+HB0291,Rahul P,24.0,Bengaluru,Suite,2025-10-22,2025-10-24,6200.0,3,Completed,CARD,5.0,2,2025,October,Wednesday,2025-10,12400.0,12400.0,Young Adult,Premium,0
+HB0126,Priya K,61.0,Delhi,Standard,2025-07-26,2025-07-30,2200.0,3,Cancelled,UPI,,4,2025,July,Saturday,2025-07,8800.0,0.0,Senior,Budget,1
+HB0311,Meera P,31.0,Delhi,Standard,2025-09-01,2025-09-03,2300.0,3,Pending,CARD,,2,2025,September,Monday,2025-09,4600.0,0.0,Adult,Budget,0
+HB0224,Meera R,75.0,Delhi,Standard,2025-03-15,2025-03-16,2200.0,3,Cancelled,UPI,,1,2025,March,Saturday,2025-03,2200.0,0.0,Senior,Budget,1
+HB0441,Ananya M,49.0,Chennai,Standard,2025-12-22,2025-12-28,2000.0,2,Completed,CASH,5.0,6,2025,December,Monday,2025-12,12000.0,12000.0,Middle Aged,Budget,0
+HB0220,Vijay K,33.0,Bengaluru,Deluxe,2025-11-26,2025-11-28,3400.0,2,Completed,CASH,4.0,2,2025,November,Wednesday,2025-11,6800.0,6800.0,Adult,Premium,0
+HB0130,Divya R,66.0,Hyderabad,Deluxe,2025-08-20,2025-08-23,3600.0,1,Completed,CARD,2.0,3,2025,August,Wednesday,2025-08,10800.0,10800.0,Senior,Premium,0
+HB0433,Priya M,58.0,Mumbai,Standard,2025-10-29,2025-11-06,1900.0,2,Completed,UPI,1.0,8,2025,October,Wednesday,2025-10,15200.0,15200.0,Middle Aged,Budget,0
+HB0491,Ananya S,61.0,Chennai,Standard,2025-12-07,2025-12-13,2000.0,1,Cancelled,CASH,,6,2025,December,Sunday,2025-12,12000.0,0.0,Senior,Budget,1
+HB0337,Rahul S,29.0,Kochi,Standard,2025-12-18,2025-12-20,2200.0,4,Cancelled,CARD,,2,2025,December,Thursday,2025-12,4400.0,0.0,Young Adult,Budget,1
+HB0389,Arun S,26.0,Hyderabad,Deluxe,2025-11-22,2025-11-25,3500.0,3,Completed,UPI,1.0,3,2025,November,Saturday,2025-11,10500.0,10500.0,Young Adult,Premium,0
+HB0298,Vijay M,21.0,Kochi,Standard,2025-06-10,2025-06-11,2100.0,3,Cancelled,CASH,,1,2025,June,Tuesday,2025-06,2100.0,0.0,Young Adult,Budget,1
+HB0366,Ananya S,63.0,Mumbai,Deluxe,2025-07-09,2025-07-14,3300.0,3,Completed,CARD,5.0,5,2025,July,Wednesday,2025-07,16500.0,16500.0,Senior,Premium,0
+HB0302,Arun R,51.0,Unknown,Standard,2025-10-29,2025-11-03,2300.0,2,Completed,UPI,1.0,5,2025,October,Wednesday,2025-10,11500.0,11500.0,Middle Aged,Budget,0
+HB0295,Priya R,69.0,Mumbai,Standard,2025-07-18,2025-07-22,2300.0,2,Completed,UNKNOWN,4.0,4,2025,July,Friday,2025-07,9200.0,9200.0,Senior,Budget,0
+HB0349,Priya P,60.0,Kochi,Suite,2025-03-07,2025-03-09,5900.0,3,Cancelled,CARD,,2,2025,March,Friday,2025-03,11800.0,0.0,Senior,Premium,1
+HB0113,Ananya M,53.0,Bengaluru,Standard,2025-07-22,2025-07-29,2300.0,3,Cancelled,CARD,,7,2025,July,Tuesday,2025-07,16100.0,0.0,Middle Aged,Budget,1
+HB0180,Kiran R,60.0,Hyderabad,Deluxe,2025-07-02,2025-07-03,3400.0,1,Completed,CASH,3.0,1,2025,July,Wednesday,2025-07,3400.0,3400.0,Senior,Premium,0
+HB0453,Rahul S,60.0,Hyderabad,Standard,2025-07-02,2025-07-09,2200.0,1,Cancelled,CASH,,7,2025,July,Wednesday,2025-07,15400.0,0.0,Senior,Budget,1
+HB0348,Kiran K,38.0,Bengaluru,Deluxe,2025-12-08,2025-12-09,3500.0,3,Cancelled,CASH,,1,2025,December,Monday,2025-12,3500.0,0.0,Adult,Premium,1
+HB0339,Meera S,73.0,Kochi,Standard,2025-03-15,2025-03-22,1900.0,2,Completed,CASH,1.0,7,2025,March,Saturday,2025-03,13300.0,13300.0,Senior,Budget,0
+HB0498,Vijay R,67.0,Hyderabad,Standard,2025-05-17,2025-05-24,2000.0,4,Completed,CASH,2.0,7,2025,May,Saturday,2025-05,14000.0,14000.0,Senior,Budget,0
+HB0371,Priya S,20.0,Delhi,Deluxe,2025-05-03,2025-05-05,3700.0,4,Completed,CASH,1.0,2,2025,May,Saturday,2025-05,7400.0,7400.0,Young Adult,Premium,0
+HB0234,Priya S,72.0,Chennai,Standard,2025-10-04,2025-10-07,1800.0,2,Completed,UPI,4.0,3,2025,October,Saturday,2025-10,5400.0,5400.0,Senior,Budget,0
+HB0461,Meera M,72.0,Bengaluru,Suite,2025-09-22,2025-09-26,6300.0,1,Cancelled,UPI,,4,2025,September,Monday,2025-09,25200.0,0.0,Senior,Premium,1
+HB0463,Meera P,56.0,Delhi,Deluxe,2025-10-01,2025-10-09,3600.0,4,Completed,UPI,2.0,8,2025,October,Wednesday,2025-10,28800.0,28800.0,Middle Aged,Premium,0
+HB0165,Kiran K,47.0,Kochi,Standard,2025-06-02,2025-06-05,1900.0,3,Pending,UPI,,3,2025,June,Monday,2025-06,5700.0,0.0,Middle Aged,Budget,0
+HB0137,Priya M,49.0,Mumbai,Deluxe,2025-08-09,2025-08-16,3500.0,2,Completed,UPI,1.0,7,2025,August,Saturday,2025-08,24500.0,24500.0,Middle Aged,Premium,0
+HB0198,Divya R,41.0,Bengaluru,Deluxe,2025-02-13,2025-02-14,3800.0,4,Cancelled,UPI,,1,2025,February,Thursday,2025-02,3800.0,0.0,Adult,Premium,1
+HB0259,Meera S,22.0,Unknown,Standard,2025-03-05,2025-03-09,2100.0,3,Completed,CASH,2.0,4,2025,March,Wednesday,2025-03,8400.0,8400.0,Young Adult,Budget,0
+HB0233,Kiran R,41.0,Delhi,Deluxe,2025-01-08,2025-01-15,3400.0,4,Completed,UPI,3.0,7,2025,January,Wednesday,2025-01,23800.0,23800.0,Adult,Premium,0
+HB0116,Vijay R,43.0,Hyderabad,Standard,2025-07-27,2025-07-31,1800.0,3,Cancelled,UPI,,4,2025,July,Sunday,2025-07,7200.0,0.0,Adult,Budget,1
+HB0121,Priya K,75.0,Kochi,Deluxe,2025-06-10,2025-06-15,3700.0,1,Completed,UPI,1.0,5,2025,June,Tuesday,2025-06,18500.0,18500.0,Senior,Premium,0
+HB0370,Vijay K,59.0,Delhi,Standard,2025-10-09,2025-10-15,1800.0,3,Cancelled,UPI,,6,2025,October,Thursday,2025-10,10800.0,0.0,Middle Aged,Budget,1
+HB0225,Meera R,18.0,Kochi,Standard,2025-09-21,2025-09-24,2000.0,1,Completed,CARD,2.0,3,2025,September,Sunday,2025-09,6000.0,6000.0,Young Adult,Budget,0
+HB0415,Rahul P,63.0,Hyderabad,Standard,2025-01-07,2025-01-14,1900.0,3,Completed,UPI,1.0,7,2025,January,Tuesday,2025-01,13300.0,13300.0,Senior,Budget,0
+HB0356,Vijay S,59.0,Kochi,Deluxe,2025-12-29,2026-01-04,3700.0,3,Cancelled,CARD,,6,2025,December,Monday,2025-12,22200.0,0.0,Middle Aged,Premium,1
+HB0128,Vijay P,31.0,Bengaluru,Standard,2025-10-07,2025-10-09,2000.0,1,Completed,CASH,4.0,2,2025,October,Tuesday,2025-10,4000.0,4000.0,Adult,Budget,0
+HB0286,Rahul R,50.0,Kochi,Standard,2025-12-09,2025-12-12,2100.0,3,Completed,CASH,5.0,3,2025,December,Tuesday,2025-12,6300.0,6300.0,Middle Aged,Budget,0
+HB0424,Meera K,42.0,Hyderabad,Deluxe,2025-08-01,2025-08-07,3300.0,4,Cancelled,CASH,,6,2025,August,Friday,2025-08,19800.0,0.0,Adult,Premium,1
+HB0108,Meera R,58.0,Mumbai,Deluxe,2025-08-31,2025-09-04,3800.0,3,Cancelled,CASH,,4,2025,August,Sunday,2025-08,15200.0,0.0,Middle Aged,Premium,1
+HB0382,Kiran P,30.0,Bengaluru,Deluxe,2025-12-08,2025-12-16,3800.0,4,Completed,UPI,2.0,8,2025,December,Monday,2025-12,30400.0,30400.0,Adult,Premium,0
+HB0334,Kiran S,56.0,Mumbai,Standard,2025-10-30,2025-11-01,2300.0,1,Cancelled,UPI,,2,2025,October,Thursday,2025-10,4600.0,0.0,Middle Aged,Budget,1
+HB0134,Divya P,62.0,Delhi,Standard,2025-07-24,2025-07-26,1700.0,2,Completed,CARD,4.0,2,2025,July,Thursday,2025-07,3400.0,3400.0,Senior,Budget,0
+HB0045,Vijay S,20.0,Hyderabad,Deluxe,2025-01-25,2025-01-29,3700.0,1,Completed,CARD,1.0,4,2025,January,Saturday,2025-01,14800.0,14800.0,Young Adult,Premium,0
+HB0477,Rahul S,55.0,Mumbai,Standard,2025-11-06,2025-11-11,1800.0,4,Completed,UPI,4.0,5,2025,November,Thursday,2025-11,9000.0,9000.0,Middle Aged,Budget,0
+HB0066,Vijay M,33.0,Hyderabad,Standard,2025-04-29,2025-05-02,2100.0,3,Cancelled,UPI,,3,2025,April,Tuesday,2025-04,6300.0,0.0,Adult,Budget,1
+HB0284,Ananya M,62.0,Hyderabad,Deluxe,2025-06-29,2025-07-06,3700.0,4,Cancelled,UPI,,7,2025,June,Sunday,2025-06,25900.0,0.0,Senior,Premium,1
+HB0086,Ananya P,30.0,Delhi,Deluxe,2025-09-13,2025-09-18,3500.0,3,Completed,CASH,3.0,5,2025,September,Saturday,2025-09,17500.0,17500.0,Adult,Premium,0
+HB0243,Kiran M,72.0,Kochi,Deluxe,2025-02-04,2025-02-08,3800.0,4,Cancelled,CASH,,4,2025,February,Tuesday,2025-02,15200.0,0.0,Senior,Premium,1
+HB0187,Ananya S,24.0,Chennai,Standard,2025-03-02,2025-03-10,2300.0,4,Pending,CARD,,8,2025,March,Sunday,2025-03,18400.0,0.0,Young Adult,Budget,0
+HB0396,Rahul R,71.0,Delhi,Suite,2025-11-16,2025-11-20,5700.0,4,Completed,UPI,4.0,4,2025,November,Sunday,2025-11,22800.0,22800.0,Senior,Premium,0
+HB0160,Priya M,46.0,Bengaluru,Suite,2025-10-14,2025-10-18,6300.0,3,Completed,UPI,2.0,4,2025,October,Tuesday,2025-10,25200.0,25200.0,Middle Aged,Premium,0
+HB0013,Arun S,25.0,Kochi,Standard,2025-09-26,2025-09-27,2100.0,4,Completed,CARD,,1,2025,September,Friday,2025-09,2100.0,2100.0,Young Adult,Budget,0
+HB0036,Ananya P,22.0,Bengaluru,Standard,2025-01-24,2025-01-29,2000.0,3,Completed,UPI,4.0,5,2025,January,Friday,2025-01,10000.0,10000.0,Young Adult,Budget,0
+HB0029,Ananya P,28.0,Kochi,Suite,2025-07-19,2025-07-23,6100.0,1,Cancelled,CARD,,4,2025,July,Saturday,2025-07,24400.0,0.0,Young Adult,Premium,1
+HB0171,Rahul M,26.0,Hyderabad,Deluxe,2025-02-08,2025-02-09,3600.0,2,Completed,CARD,1.0,1,2025,February,Saturday,2025-02,3600.0,3600.0,Young Adult,Premium,0
+HB0143,Vijay K,71.0,Bengaluru,Deluxe,2025-04-11,2025-04-19,3600.0,3,Completed,CARD,5.0,8,2025,April,Friday,2025-04,28800.0,28800.0,Senior,Premium,0
+HB0411,Arun K,31.0,Bengaluru,Standard,2025-03-05,2025-03-13,1700.0,1,Completed,CASH,4.0,8,2025,March,Wednesday,2025-03,13600.0,13600.0,Adult,Budget,0
+HB0437,Divya R,48.0,Delhi,Standard,2025-07-27,2025-08-04,1900.0,1,Completed,CASH,3.0,8,2025,July,Sunday,2025-07,15200.0,15200.0,Middle Aged,Budget,0
+HB0222,Ananya K,51.0,Delhi,Standard,2025-06-16,2025-06-23,2300.0,2,Completed,UPI,2.0,7,2025,June,Monday,2025-06,16100.0,16100.0,Middle Aged,Budget,0
+HB0096,Kiran M,34.0,Delhi,Deluxe,2025-04-16,2025-04-17,3300.0,2,Cancelled,CARD,,1,2025,April,Wednesday,2025-04,3300.0,0.0,Adult,Premium,1
+HB0052,Ananya R,48.0,Hyderabad,Standard,2025-03-13,2025-03-14,1800.0,2,Completed,UPI,5.0,1,2025,March,Thursday,2025-03,1800.0,1800.0,Middle Aged,Budget,0
+HB0241,Kiran K,31.0,Hyderabad,Deluxe,2025-02-21,2025-02-24,3400.0,4,Completed,CARD,1.0,3,2025,February,Friday,2025-02,10200.0,10200.0,Adult,Premium,0
+HB0384,Kiran M,44.0,Delhi,Standard,2025-03-29,2025-03-31,1900.0,1,Completed,UPI,1.0,2,2025,March,Saturday,2025-03,3800.0,3800.0,Adult,Budget,0
+HB0352,Ananya K,20.0,Delhi,Deluxe,2025-01-17,2025-01-23,3500.0,3,Completed,UPI,3.0,6,2025,January,Friday,2025-01,21000.0,21000.0,Young Adult,Premium,0
+HB0391,Arun M,50.0,Chennai,Deluxe,2025-09-30,2025-10-07,3300.0,3,Completed,CASH,1.0,7,2025,September,Tuesday,2025-09,23100.0,23100.0,Middle Aged,Premium,0
+HB0179,Meera M,49.0,Hyderabad,Standard,2025-11-25,2025-12-01,1700.0,3,Completed,CASH,5.0,6,2025,November,Tuesday,2025-11,10200.0,10200.0,Middle Aged,Budget,0
+HB0042,Divya M,51.0,Delhi,Standard,2025-10-04,2025-10-10,1800.0,1,Completed,CARD,5.0,6,2025,October,Saturday,2025-10,10800.0,10800.0,Middle Aged,Budget,0
+HB0449,Rahul P,74.0,Delhi,Deluxe,2025-07-10,2025-07-13,3400.0,4,Completed,UPI,2.0,3,2025,July,Thursday,2025-07,10200.0,10200.0,Senior,Premium,0
+HB0400,Meera P,71.0,Unknown,Standard,2025-04-24,2025-04-29,2300.0,4,Cancelled,CASH,,5,2025,April,Thursday,2025-04,11500.0,0.0,Senior,Budget,1
+HB0207,Rahul S,27.0,Mumbai,Suite,2025-10-06,2025-10-10,6100.0,2,Cancelled,CASH,,4,2025,October,Monday,2025-10,24400.0,0.0,Young Adult,Premium,1
+HB0283,Kiran R,47.0,Chennai,Standard,2025-09-02,2025-09-05,2200.0,4,Completed,CARD,2.0,3,2025,September,Tuesday,2025-09,6600.0,6600.0,Middle Aged,Budget,0
+HB0359,Arun R,36.0,Kochi,Deluxe,2025-02-03,2025-02-06,3200.0,2,Pending,UPI,,3,2025,February,Monday,2025-02,9600.0,0.0,Adult,Budget,0
+HB0255,Kiran P,20.0,Hyderabad,Deluxe,2025-08-30,2025-09-01,3400.0,1,Completed,UPI,4.0,2,2025,August,Saturday,2025-08,6800.0,6800.0,Young Adult,Premium,0
+HB0425,Arun M,55.0,Chennai,Deluxe,2025-06-02,2025-06-05,3400.0,4,Completed,CASH,2.0,3,2025,June,Monday,2025-06,10200.0,10200.0,Middle Aged,Premium,0
+HB0005,Rahul K,19.0,Kochi,Standard,2025-06-08,2025-06-09,2200.0,3,Completed,CARD,3.0,1,2025,June,Sunday,2025-06,2200.0,2200.0,Young Adult,Budget,0
+HB0257,Arun M,54.0,Chennai,Standard,2025-09-05,2025-09-10,1700.0,2,Cancelled,CARD,,5,2025,September,Friday,2025-09,8500.0,0.0,Middle Aged,Budget,1
+HB0462,Meera S,67.0,Hyderabad,Deluxe,2025-02-21,2025-02-26,3200.0,3,Cancelled,CARD,,5,2025,February,Friday,2025-02,16000.0,0.0,Senior,Budget,1
+HB0101,Vijay M,43.0,Bengaluru,Deluxe,2025-10-31,2025-11-08,3500.0,2,Completed,UPI,1.0,8,2025,October,Friday,2025-10,28000.0,28000.0,Adult,Premium,0
+HB0227,Vijay R,24.0,Hyderabad,Standard,2025-10-23,2025-10-24,1900.0,3,Completed,CARD,5.0,1,2025,October,Thursday,2025-10,1900.0,1900.0,Young Adult,Budget,0
+HB0440,Ananya S,47.0,Chennai,Deluxe,2025-05-26,2025-05-29,3500.0,1,Completed,UPI,5.0,3,2025,May,Monday,2025-05,10500.0,10500.0,Middle Aged,Premium,0
+HB0214,Meera S,30.0,Kochi,Standard,2025-06-14,2025-06-18,2100.0,3,Completed,UPI,3.0,4,2025,June,Saturday,2025-06,8400.0,8400.0,Adult,Budget,0
+HB0435,Rahul K,28.0,Delhi,Deluxe,2025-06-08,2025-06-12,3500.0,4,Completed,CARD,2.0,4,2025,June,Sunday,2025-06,14000.0,14000.0,Young Adult,Premium,0
+HB0172,Ananya R,23.0,Chennai,Standard,2025-02-02,2025-02-08,2000.0,3,Cancelled,UPI,,6,2025,February,Sunday,2025-02,12000.0,0.0,Young Adult,Budget,1
+HB0099,Priya R,34.0,Kochi,Deluxe,2025-08-21,2025-08-29,3800.0,4,Completed,CASH,1.0,8,2025,August,Thursday,2025-08,30400.0,30400.0,Adult,Premium,0
+HB0293,Divya S,32.0,Hyderabad,Deluxe,2025-12-15,2025-12-23,3400.0,2,Completed,UPI,5.0,8,2025,December,Monday,2025-12,27200.0,27200.0,Adult,Premium,0
+HB0216,Priya M,34.0,Mumbai,Deluxe,2025-04-10,2025-04-15,3300.0,2,Completed,UNKNOWN,3.0,5,2025,April,Thursday,2025-04,16500.0,16500.0,Adult,Premium,0
+HB0062,Arun P,27.0,Bengaluru,Standard,2025-09-29,2025-10-03,2100.0,1,Completed,CASH,4.0,4,2025,September,Monday,2025-09,8400.0,8400.0,Young Adult,Budget,0
+HB0048,Divya K,69.0,Chennai,Deluxe,2025-11-22,2025-11-29,3600.0,1,Completed,CARD,4.0,7,2025,November,Saturday,2025-11,25200.0,25200.0,Senior,Premium,0
+HB0033,Rahul R,21.0,Chennai,Standard,2025-02-03,2025-02-09,1900.0,3,Completed,CASH,3.0,6,2025,February,Monday,2025-02,11400.0,11400.0,Young Adult,Budget,0
+HB0268,Arun P,61.0,Mumbai,Deluxe,2025-05-07,2025-05-08,3600.0,2,Cancelled,UPI,,1,2025,May,Wednesday,2025-05,3600.0,0.0,Senior,Premium,1
+HB0328,Arun P,49.0,Hyderabad,Deluxe,2025-01-14,2025-01-19,3300.0,3,Completed,CASH,1.0,5,2025,January,Tuesday,2025-01,16500.0,16500.0,Middle Aged,Premium,0
+HB0201,Meera P,26.0,Kochi,Standard,2025-05-14,2025-05-22,2000.0,3,Completed,CASH,5.0,8,2025,May,Wednesday,2025-05,16000.0,16000.0,Young Adult,Budget,0
+HB0484,Meera S,57.0,Bengaluru,Standard,2025-10-18,2025-10-22,2200.0,4,Completed,CARD,1.0,4,2025,October,Saturday,2025-10,8800.0,8800.0,Middle Aged,Budget,0
+HB0028,Vijay K,23.0,Hyderabad,Deluxe,2025-10-28,2025-10-29,3200.0,2,Completed,CASH,3.0,1,2025,October,Tuesday,2025-10,3200.0,3200.0,Young Adult,Budget,0
+HB0426,Priya P,51.0,Mumbai,Standard,2025-03-14,2025-03-15,1800.0,1,Cancelled,CASH,,1,2025,March,Friday,2025-03,1800.0,0.0,Middle Aged,Budget,1
+HB0231,Vijay R,59.0,Unknown,Standard,2025-06-19,2025-06-27,1700.0,4,Pending,CARD,,8,2025,June,Thursday,2025-06,13600.0,0.0,Middle Aged,Budget,0
+HB0261,Divya K,28.0,Chennai,Standard,2025-10-17,2025-10-25,2300.0,1,Completed,UPI,1.0,8,2025,October,Friday,2025-10,18400.0,18400.0,Young Adult,Budget,0
+HB0379,Priya K,28.0,Bengaluru,Deluxe,2025-05-19,2025-05-25,3500.0,3,Completed,CARD,3.0,6,2025,May,Monday,2025-05,21000.0,21000.0,Young Adult,Premium,0
+HB0289,Arun P,74.0,Kochi,Standard,2025-07-17,2025-07-20,1800.0,3,Completed,UPI,2.0,3,2025,July,Thursday,2025-07,5400.0,5400.0,Senior,Budget,0
+HB0163,Meera P,74.0,Delhi,Standard,2025-05-30,2025-06-01,1900.0,4,Cancelled,UPI,,2,2025,May,Friday,2025-05,3800.0,0.0,Senior,Budget,1
+HB0438,Kiran R,45.0,Mumbai,Suite,2025-12-05,2025-12-10,5700.0,3,Pending,UPI,,5,2025,December,Friday,2025-12,28500.0,0.0,Middle Aged,Premium,0
+HB0139,Meera P,22.0,Unknown,Standard,2025-05-07,2025-05-12,1700.0,1,Completed,UPI,4.0,5,2025,May,Wednesday,2025-05,8500.0,8500.0,Young Adult,Budget,0
+HB0063,Vijay R,42.0,Delhi,Standard,2025-05-14,2025-05-15,2100.0,4,Pending,CARD,,1,2025,May,Wednesday,2025-05,2100.0,0.0,Adult,Budget,0
+HB0136,Kiran K,45.0,Mumbai,Suite,2025-04-21,2025-04-28,5700.0,3,Completed,UPI,1.0,7,2025,April,Monday,2025-04,39900.0,39900.0,Middle Aged,Premium,0
+HB0129,Vijay M,67.0,Delhi,Standard,2025-07-29,2025-08-05,2100.0,2,Completed,UPI,3.0,7,2025,July,Tuesday,2025-07,14700.0,14700.0,Senior,Budget,0
+HB0493,Rahul K,26.0,Kochi,Suite,2025-10-02,2025-10-10,5800.0,4,Completed,UPI,2.0,8,2025,October,Thursday,2025-10,46400.0,46400.0,Young Adult,Premium,0
+HB0009,Kiran R,21.0,Chennai,Standard,2025-03-15,2025-03-18,2200.0,3,Completed,UPI,,3,2025,March,Saturday,2025-03,6600.0,6600.0,Young Adult,Budget,0
+HB0327,Priya M,37.0,Mumbai,Suite,2025-03-28,2025-03-30,6000.0,1,Completed,UPI,3.0,2,2025,March,Friday,2025-03,12000.0,12000.0,Adult,Premium,0
+HB0479,Ananya K,49.0,Unknown,Standard,2025-08-31,2025-09-08,1700.0,1,Pending,CASH,,8,2025,August,Sunday,2025-08,13600.0,0.0,Middle Aged,Budget,0
+HB0065,Meera K,63.0,Kochi,Standard,2025-05-30,2025-06-07,2000.0,1,Completed,CARD,1.0,8,2025,May,Friday,2025-05,16000.0,16000.0,Senior,Budget,0
+HB0301,Divya K,71.0,Chennai,Standard,2025-05-13,2025-05-18,1700.0,1,Completed,CARD,5.0,5,2025,May,Tuesday,2025-05,8500.0,8500.0,Senior,Budget,0
+HB0015,Arun R,33.0,Chennai,Suite,2025-09-19,2025-09-27,6100.0,3,Cancelled,CARD,,8,2025,September,Friday,2025-09,48800.0,0.0,Adult,Premium,1
+HB0157,Priya P,47.0,Kochi,Standard,2025-02-16,2025-02-18,2300.0,4,Completed,UPI,5.0,2,2025,February,Sunday,2025-02,4600.0,4600.0,Middle Aged,Budget,0
+HB0041,Rahul R,60.0,Chennai,Deluxe,2025-03-02,2025-03-07,3400.0,2,Completed,CARD,5.0,5,2025,March,Sunday,2025-03,17000.0,17000.0,Senior,Premium,0
+HB0380,Meera R,20.0,Mumbai,Deluxe,2025-04-06,2025-04-13,3500.0,1,Pending,UPI,,7,2025,April,Sunday,2025-04,24500.0,0.0,Young Adult,Premium,0
+HB0474,Divya R,32.0,Bengaluru,Suite,2025-06-20,2025-06-27,5800.0,1,Completed,CASH,4.0,7,2025,June,Friday,2025-06,40600.0,40600.0,Adult,Premium,0
+HB0416,Meera P,22.0,Hyderabad,Deluxe,2025-09-05,2025-09-06,3300.0,1,Cancelled,UPI,,1,2025,September,Friday,2025-09,3300.0,0.0,Young Adult,Premium,1
+HB0217,Priya R,38.0,Hyderabad,Deluxe,2025-01-29,2025-02-06,3700.0,1,Pending,CARD,,8,2025,January,Wednesday,2025-01,29600.0,0.0,Adult,Premium,0
+HB0280,Rahul S,43.0,Mumbai,Standard,2025-01-31,2025-02-01,1800.0,1,Completed,CARD,2.0,1,2025,January,Friday,2025-01,1800.0,1800.0,Adult,Budget,0
+HB0448,Divya M,39.0,Chennai,Deluxe,2025-12-15,2025-12-20,3400.0,4,Completed,CASH,3.0,5,2025,December,Monday,2025-12,17000.0,17000.0,Adult,Premium,0
+HB0487,Kiran P,35.0,Delhi,Standard,2025-05-02,2025-05-10,1800.0,4,Completed,CASH,3.0,8,2025,May,Friday,2025-05,14400.0,14400.0,Adult,Budget,0
+HB0338,Vijay R,52.0,Unknown,Standard,2025-04-26,2025-04-27,2100.0,1,Cancelled,UPI,,1,2025,April,Saturday,2025-04,2100.0,0.0,Middle Aged,Budget,1
+HB0237,Meera P,39.0,Mumbai,Standard,2025-08-31,2025-09-01,2000.0,2,Completed,CASH,2.0,1,2025,August,Sunday,2025-08,2000.0,2000.0,Adult,Budget,0
+HB0208,Rahul R,61.0,Mumbai,Standard,2025-12-20,2025-12-25,2200.0,2,Completed,CASH,2.0,5,2025,December,Saturday,2025-12,11000.0,11000.0,Senior,Budget,0
+HB0213,Rahul K,64.0,Hyderabad,Suite,2025-10-15,2025-10-23,6000.0,2,Completed,CARD,3.0,8,2025,October,Wednesday,2025-10,48000.0,48000.0,Senior,Premium,0
+HB0296,Divya S,33.0,Mumbai,Standard,2025-07-10,2025-07-12,2200.0,1,Completed,CASH,1.0,2,2025,July,Thursday,2025-07,4400.0,4400.0,Adult,Budget,0
+HB0471,Vijay K,45.0,Hyderabad,Deluxe,2025-09-27,2025-10-04,3600.0,3,Completed,UPI,1.0,7,2025,September,Saturday,2025-09,25200.0,25200.0,Middle Aged,Premium,0
+HB0252,Vijay P,64.0,Hyderabad,Suite,2025-06-30,2025-07-02,5900.0,1,Completed,UNKNOWN,3.0,2,2025,June,Monday,2025-06,11800.0,11800.0,Senior,Premium,0
+HB0472,Rahul S,71.0,Mumbai,Standard,2025-10-21,2025-10-25,2000.0,1,Completed,UPI,4.0,4,2025,October,Tuesday,2025-10,8000.0,8000.0,Senior,Budget,0
+HB0304,Ananya S,19.0,Bengaluru,Suite,2025-11-24,2025-12-01,5900.0,4,Completed,CARD,5.0,7,2025,November,Monday,2025-11,41300.0,41300.0,Young Adult,Premium,0
+HB0351,Vijay P,60.0,Delhi,Standard,2025-07-14,2025-07-22,1800.0,1,Completed,CARD,2.0,8,2025,July,Monday,2025-07,14400.0,14400.0,Senior,Budget,0
+HB0270,Divya K,37.0,Delhi,Deluxe,2025-08-04,2025-08-05,3500.0,3,Completed,CASH,2.0,1,2025,August,Monday,2025-08,3500.0,3500.0,Adult,Premium,0
+HB0202,Ananya M,31.0,Kochi,Suite,2025-11-28,2025-11-29,5900.0,2,Completed,CASH,1.0,1,2025,November,Friday,2025-11,5900.0,5900.0,Adult,Premium,0
+HB0162,Priya P,45.0,Hyderabad,Deluxe,2025-08-31,2025-09-05,3200.0,1,Cancelled,UPI,,5,2025,August,Sunday,2025-08,16000.0,0.0,Middle Aged,Budget,1
+HB0044,Divya S,62.0,Bengaluru,Standard,2025-05-10,2025-05-15,2000.0,4,Completed,CASH,3.0,5,2025,May,Saturday,2025-05,10000.0,10000.0,Senior,Budget,0
+HB0218,Ananya S,32.0,Hyderabad,Suite,2025-02-05,2025-02-13,6100.0,3,Completed,UPI,4.0,8,2025,February,Wednesday,2025-02,48800.0,48800.0,Adult,Premium,0
+HB0402,Meera S,73.0,Bengaluru,Suite,2025-10-11,2025-10-17,6100.0,1,Cancelled,CASH,,6,2025,October,Saturday,2025-10,36600.0,0.0,Senior,Premium,1
+HB0191,Arun S,41.0,Hyderabad,Suite,2025-09-07,2025-09-08,6200.0,2,Completed,CASH,3.0,1,2025,September,Sunday,2025-09,6200.0,6200.0,Adult,Premium,0
+HB0310,Arun P,53.0,Delhi,Standard,2025-02-09,2025-02-16,2000.0,2,Completed,UPI,5.0,7,2025,February,Sunday,2025-02,14000.0,14000.0,Middle Aged,Budget,0
+HB0260,Meera M,50.0,Bengaluru,Standard,2025-08-03,2025-08-09,1800.0,1,Completed,CASH,5.0,6,2025,August,Sunday,2025-08,10800.0,10800.0,Middle Aged,Budget,0
+HB0106,Arun K,25.0,Hyderabad,Deluxe,2025-10-15,2025-10-19,3600.0,1,Completed,CARD,2.0,4,2025,October,Wednesday,2025-10,14400.0,14400.0,Young Adult,Premium,0
+HB0054,Meera S,59.0,Kochi,Deluxe,2025-06-20,2025-06-25,3800.0,3,Completed,UPI,3.0,5,2025,June,Friday,2025-06,19000.0,19000.0,Middle Aged,Premium,0
+HB0390,Vijay M,65.0,Delhi,Suite,2025-02-25,2025-03-01,6300.0,2,Completed,CARD,5.0,4,2025,February,Tuesday,2025-02,25200.0,25200.0,Senior,Premium,0
+HB0002,Ananya K,55.0,Mumbai,Suite,2025-10-10,2025-10-15,5700.0,1,Completed,CASH,,5,2025,October,Friday,2025-10,28500.0,28500.0,Middle Aged,Premium,0
+HB0455,Kiran R,52.0,Delhi,Standard,2025-08-06,2025-08-10,1900.0,3,Completed,CARD,3.0,4,2025,August,Wednesday,2025-08,7600.0,7600.0,Middle Aged,Budget,0
+HB0499,Arun R,60.0,Chennai,Deluxe,2025-12-05,2025-12-11,3800.0,4,Cancelled,UPI,,6,2025,December,Friday,2025-12,22800.0,0.0,Senior,Premium,1
+HB0050,Vijay S,55.0,Hyderabad,Deluxe,2025-10-12,2025-10-19,3800.0,4,Completed,UPI,4.0,7,2025,October,Sunday,2025-10,26600.0,26600.0,Middle Aged,Premium,0
+HB0420,Ananya P,53.0,Bengaluru,Standard,2025-07-04,2025-07-09,2100.0,4,Completed,UPI,4.0,5,2025,July,Friday,2025-07,10500.0,10500.0,Middle Aged,Budget,0
+HB0081,Rahul M,69.0,Mumbai,Deluxe,2025-12-10,2025-12-12,3400.0,3,Completed,CASH,3.0,2,2025,December,Wednesday,2025-12,6800.0,6800.0,Senior,Premium,0
+HB0206,Arun K,47.0,Kochi,Standard,2025-04-08,2025-04-10,2000.0,4,Cancelled,CASH,,2,2025,April,Tuesday,2025-04,4000.0,0.0,Middle Aged,Budget,1
+HB0035,Rahul P,23.0,Hyderabad,Deluxe,2025-11-21,2025-11-22,3200.0,1,Pending,UPI,,1,2025,November,Friday,2025-11,3200.0,0.0,Young Adult,Budget,0
+HB0431,Vijay M,59.0,Mumbai,Standard,2025-01-31,2025-02-01,2300.0,4,Cancelled,CASH,,1,2025,January,Friday,2025-01,2300.0,0.0,Middle Aged,Budget,1
+HB0264,Arun M,54.0,Kochi,Standard,2025-12-04,2025-12-06,2000.0,1,Pending,CASH,,2,2025,December,Thursday,2025-12,4000.0,0.0,Middle Aged,Budget,0
+HB0428,Vijay R,26.0,Hyderabad,Standard,2025-10-21,2025-10-26,1700.0,3,Completed,CARD,2.0,5,2025,October,Tuesday,2025-10,8500.0,8500.0,Young Adult,Budget,0
+HB0367,Kiran K,48.0,Bengaluru,Deluxe,2025-06-21,2025-06-25,3200.0,3,Completed,CASH,3.0,4,2025,June,Saturday,2025-06,12800.0,12800.0,Middle Aged,Budget,0
+HB0092,Rahul P,35.0,Bengaluru,Suite,2025-10-21,2025-10-22,5900.0,3,Cancelled,CASH,,1,2025,October,Tuesday,2025-10,5900.0,0.0,Adult,Premium,1
+HB0340,Priya K,73.0,Delhi,Standard,2025-12-14,2025-12-22,2000.0,3,Completed,UNKNOWN,5.0,8,2025,December,Sunday,2025-12,16000.0,16000.0,Senior,Budget,0
+HB0489,Meera R,42.0,Delhi,Standard,2025-10-07,2025-10-15,2300.0,4,Completed,UPI,2.0,8,2025,October,Tuesday,2025-10,18400.0,18400.0,Adult,Budget,0
+HB0053,Ananya M,72.0,Kochi,Deluxe,2025-05-13,2025-05-14,3800.0,3,Cancelled,CARD,,1,2025,May,Tuesday,2025-05,3800.0,0.0,Senior,Premium,1
+HB0346,Arun M,45.0,Delhi,Standard,2025-04-04,2025-04-11,1900.0,1,Completed,CASH,4.0,7,2025,April,Friday,2025-04,13300.0,13300.0,Middle Aged,Budget,0
+HB0265,Priya P,41.0,Delhi,Standard,2025-12-28,2026-01-01,2200.0,2,Completed,CARD,3.0,4,2025,December,Sunday,2025-12,8800.0,8800.0,Adult,Budget,0
+HB0242,Ananya P,35.0,Chennai,Deluxe,2025-08-02,2025-08-06,3800.0,3,Cancelled,UPI,,4,2025,August,Saturday,2025-08,15200.0,0.0,Adult,Premium,1
+HB0014,Rahul P,26.0,Hyderabad,Standard,2025-10-05,2025-10-13,2300.0,4,Completed,CARD,1.0,8,2025,October,Sunday,2025-10,18400.0,18400.0,Young Adult,Budget,0
+HB0316,Divya R,22.0,Chennai,Deluxe,2025-08-29,2025-09-01,3500.0,1,Pending,UPI,,3,2025,August,Friday,2025-08,10500.0,0.0,Young Adult,Premium,0
+HB0089,Vijay P,55.0,Mumbai,Standard,2025-10-08,2025-10-13,1700.0,4,Completed,CARD,2.0,5,2025,October,Wednesday,2025-10,8500.0,8500.0,Middle Aged,Budget,0
+HB0388,Priya P,28.0,Bengaluru,Deluxe,2025-10-31,2025-11-05,3800.0,1,Completed,CASH,2.0,5,2025,October,Friday,2025-10,19000.0,19000.0,Young Adult,Premium,0
+HB0274,Kiran M,25.0,Chennai,Deluxe,2025-12-16,2025-12-24,3500.0,1,Completed,CASH,3.0,8,2025,December,Tuesday,2025-12,28000.0,28000.0,Young Adult,Premium,0
+HB0167,Divya R,52.0,Hyderabad,Standard,2025-04-28,2025-05-01,2200.0,1,Completed,UPI,1.0,3,2025,April,Monday,2025-04,6600.0,6600.0,Middle Aged,Budget,0
+HB0329,Ananya P,57.0,Bengaluru,Suite,2025-02-21,2025-03-01,5800.0,1,Completed,UPI,3.0,8,2025,February,Friday,2025-02,46400.0,46400.0,Middle Aged,Premium,0
+HB0135,Rahul P,73.0,Mumbai,Standard,2025-10-18,2025-10-19,2200.0,4,Completed,CARD,5.0,1,2025,October,Saturday,2025-10,2200.0,2200.0,Senior,Budget,0
+HB0307,Arun P,23.0,Kochi,Standard,2025-04-21,2025-04-25,1900.0,2,Cancelled,CASH,,4,2025,April,Monday,2025-04,7600.0,0.0,Young Adult,Budget,1
+HB0497,Divya M,19.0,Chennai,Standard,2025-02-13,2025-02-19,2200.0,4,Completed,CARD,2.0,6,2025,February,Thursday,2025-02,13200.0,13200.0,Young Adult,Budget,0
+HB0320,Rahul R,69.0,Bengaluru,Deluxe,2025-10-08,2025-10-16,3300.0,3,Completed,UPI,1.0,8,2025,October,Wednesday,2025-10,26400.0,26400.0,Senior,Premium,0
+HB0244,Kiran M,43.0,Bengaluru,Standard,2025-08-26,2025-08-29,2300.0,2,Completed,UPI,1.0,3,2025,August,Tuesday,2025-08,6900.0,6900.0,Adult,Budget,0
+HB0055,Meera P,42.0,Bengaluru,Suite,2025-07-01,2025-07-07,5700.0,3,Completed,UNKNOWN,3.0,6,2025,July,Tuesday,2025-07,34200.0,34200.0,Adult,Premium,0
+HB0364,Meera S,53.0,Mumbai,Suite,2025-11-23,2025-11-29,6200.0,1,Pending,UPI,,6,2025,November,Sunday,2025-11,37200.0,0.0,Middle Aged,Premium,0
+HB0470,Vijay P,53.0,Kochi,Suite,2025-12-07,2025-12-14,5800.0,1,Completed,UPI,4.0,7,2025,December,Sunday,2025-12,40600.0,40600.0,Middle Aged,Premium,0
+HB0175,Divya S,55.0,Hyderabad,Deluxe,2025-09-12,2025-09-19,3300.0,2,Completed,CARD,3.0,7,2025,September,Friday,2025-09,23100.0,23100.0,Middle Aged,Premium,0
+HB0446,Divya R,60.0,Hyderabad,Deluxe,2025-08-30,2025-09-05,3400.0,1,Completed,CASH,3.0,6,2025,August,Saturday,2025-08,20400.0,20400.0,Senior,Premium,0
+HB0190,Ananya P,27.0,Mumbai,Deluxe,2025-04-21,2025-04-27,3400.0,1,Completed,CARD,3.0,6,2025,April,Monday,2025-04,20400.0,20400.0,Young Adult,Premium,0
+HB0464,Rahul P,39.0,Delhi,Suite,2025-06-02,2025-06-04,5900.0,2,Completed,UPI,4.0,2,2025,June,Monday,2025-06,11800.0,11800.0,Adult,Premium,0
+HB0188,Rahul R,72.0,Chennai,Deluxe,2025-05-20,2025-05-23,3200.0,1,Completed,CASH,1.0,3,2025,May,Tuesday,2025-05,9600.0,9600.0,Senior,Budget,0
+HB0170,Priya P,30.0,Kochi,Suite,2025-01-09,2025-01-13,5700.0,3,Completed,CASH,2.0,4,2025,January,Thursday,2025-01,22800.0,22800.0,Adult,Premium,0
+HB0059,Vijay K,27.0,Chennai,Standard,2025-09-29,2025-10-06,1800.0,3,Completed,CARD,5.0,7,2025,September,Monday,2025-09,12600.0,12600.0,Young Adult,Budget,0
+HB0475,Meera R,23.0,Mumbai,Standard,2025-08-20,2025-08-27,1700.0,4,Completed,UPI,2.0,7,2025,August,Wednesday,2025-08,11900.0,11900.0,Young Adult,Budget,0
+HB0049,Meera M,35.0,Hyderabad,Deluxe,2025-09-05,2025-09-10,3400.0,1,Completed,UPI,3.0,5,2025,September,Friday,2025-09,17000.0,17000.0,Adult,Premium,0
+HB0345,Arun P,71.0,Hyderabad,Standard,2025-11-27,2025-12-04,1800.0,4,Completed,UPI,2.0,7,2025,November,Thursday,2025-11,12600.0,12600.0,Senior,Budget,0
+HB0236,Meera K,29.0,Bengaluru,Standard,2025-09-20,2025-09-24,2300.0,3,Cancelled,CASH,,4,2025,September,Saturday,2025-09,9200.0,0.0,Young Adult,Budget,1
+HB0253,Kiran S,73.0,Mumbai,Suite,2025-03-10,2025-03-17,6100.0,1,Completed,UPI,4.0,7,2025,March,Monday,2025-03,42700.0,42700.0,Senior,Premium,0
+HB0022,Vijay S,37.0,Bengaluru,Standard,2025-05-16,2025-05-22,2000.0,3,Completed,UPI,1.0,6,2025,May,Friday,2025-05,12000.0,12000.0,Adult,Budget,0
+HB0314,Ananya P,43.0,Bengaluru,Deluxe,2025-04-13,2025-04-18,3400.0,4,Completed,UPI,3.0,5,2025,April,Sunday,2025-04,17000.0,17000.0,Adult,Premium,0
+HB0460,Arun S,30.0,Delhi,Standard,2025-02-08,2025-02-16,2300.0,4,Completed,CARD,3.0,8,2025,February,Saturday,2025-02,18400.0,18400.0,Adult,Budget,0
+HB0161,Meera P,50.0,Hyderabad,Deluxe,2025-12-30,2026-01-06,3400.0,1,Cancelled,UPI,,7,2025,December,Tuesday,2025-12,23800.0,0.0,Middle Aged,Premium,1
+HB0277,Ananya S,48.0,Bengaluru,Suite,2025-06-20,2025-06-23,5800.0,2,Pending,UPI,,3,2025,June,Friday,2025-06,17400.0,0.0,Middle Aged,Premium,0
+HB0444,Ananya M,47.0,Hyderabad,Standard,2025-06-28,2025-07-05,2200.0,3,Pending,CASH,,7,2025,June,Saturday,2025-06,15400.0,0.0,Middle Aged,Budget,0
+HB0192,Meera K,47.0,Hyderabad,Standard,2025-08-19,2025-08-20,2300.0,3,Cancelled,UPI,,1,2025,August,Tuesday,2025-08,2300.0,0.0,Middle Aged,Budget,1
+HB0386,Priya R,42.0,Kochi,Standard,2025-02-14,2025-02-16,2300.0,4,Completed,CARD,1.0,2,2025,February,Friday,2025-02,4600.0,4600.0,Adult,Budget,0
+HB0294,Priya K,56.0,Bengaluru,Suite,2025-05-02,2025-05-05,6200.0,4,Completed,CASH,1.0,3,2025,May,Friday,2025-05,18600.0,18600.0,Middle Aged,Premium,0
+HB0414,Priya S,49.0,Kochi,Standard,2025-02-18,2025-02-23,2300.0,1,Completed,UPI,5.0,5,2025,February,Tuesday,2025-02,11500.0,11500.0,Middle Aged,Budget,0
+HB0492,Ananya S,61.0,Chennai,Standard,2025-11-13,2025-11-18,2200.0,2,Completed,CARD,5.0,5,2025,November,Thursday,2025-11,11000.0,11000.0,Senior,Budget,0
+HB0344,Ananya R,35.0,Chennai,Deluxe,2025-07-07,2025-07-09,3500.0,1,Completed,CASH,2.0,2,2025,July,Monday,2025-07,7000.0,7000.0,Adult,Premium,0
+HB0258,Rahul R,49.0,Bengaluru,Deluxe,2025-02-07,2025-02-09,3400.0,3,Completed,CASH,3.0,2,2025,February,Friday,2025-02,6800.0,6800.0,Middle Aged,Premium,0
+HB0309,Kiran M,48.0,Kochi,Deluxe,2025-04-26,2025-04-30,3200.0,2,Completed,CARD,1.0,4,2025,April,Saturday,2025-04,12800.0,12800.0,Middle Aged,Budget,0
+HB0150,Kiran S,60.0,Hyderabad,Standard,2025-01-22,2025-01-25,2000.0,4,Completed,CASH,4.0,3,2025,January,Wednesday,2025-01,6000.0,6000.0,Senior,Budget,0
+HB0131,Priya R,44.0,Bengaluru,Deluxe,2025-07-26,2025-07-28,3400.0,2,Completed,UPI,3.0,2,2025,July,Saturday,2025-07,6800.0,6800.0,Adult,Premium,0
+HB0152,Vijay K,22.0,Delhi,Suite,2025-04-13,2025-04-21,6100.0,3,Completed,CASH,5.0,8,2025,April,Sunday,2025-04,48800.0,48800.0,Young Adult,Premium,0
+HB0360,Vijay R,43.0,Mumbai,Standard,2025-10-01,2025-10-08,1900.0,3,Completed,CARD,5.0,7,2025,October,Wednesday,2025-10,13300.0,13300.0,Adult,Budget,0
+HB0100,Priya K,54.0,Hyderabad,Standard,2025-02-21,2025-02-27,1900.0,4,Pending,UPI,,6,2025,February,Friday,2025-02,11400.0,0.0,Middle Aged,Budget,0
+HB0373,Kiran P,68.0,Chennai,Suite,2025-05-30,2025-05-31,5900.0,3,Cancelled,CASH,,1,2025,May,Friday,2025-05,5900.0,0.0,Senior,Premium,1
+HB0088,Vijay R,57.0,Mumbai,Deluxe,2025-04-25,2025-04-28,3300.0,4,Pending,CARD,,3,2025,April,Friday,2025-04,9900.0,0.0,Middle Aged,Premium,0
+HB0459,Meera P,23.0,Bengaluru,Standard,2025-11-03,2025-11-11,2000.0,3,Completed,CARD,2.0,8,2025,November,Monday,2025-11,16000.0,16000.0,Young Adult,Budget,0
+HB0331,Arun P,70.0,Chennai,Standard,2025-07-19,2025-07-22,2000.0,2,Completed,UPI,4.0,3,2025,July,Saturday,2025-07,6000.0,6000.0,Senior,Budget,0
+HB0215,Priya M,60.0,Kochi,Deluxe,2025-09-26,2025-09-27,3700.0,4,Pending,CASH,,1,2025,September,Friday,2025-09,3700.0,0.0,Senior,Premium,0
+HB0467,Priya S,63.0,Kochi,Deluxe,2025-03-02,2025-03-04,3200.0,3,Completed,CARD,5.0,2,2025,March,Sunday,2025-03,6400.0,6400.0,Senior,Budget,0
+HB0122,Meera P,30.0,Mumbai,Standard,2025-09-01,2025-09-09,2100.0,1,Completed,CARD,5.0,8,2025,September,Monday,2025-09,16800.0,16800.0,Adult,Budget,0
+HB0021,Divya P,65.0,Bengaluru,Standard,2025-07-02,2025-07-10,2300.0,2,Completed,UPI,1.0,8,2025,July,Wednesday,2025-07,18400.0,18400.0,Senior,Budget,0
+HB0189,Kiran P,74.0,Bengaluru,Deluxe,2025-03-29,2025-03-30,3700.0,4,Cancelled,UNKNOWN,,1,2025,March,Saturday,2025-03,3700.0,0.0,Senior,Premium,1
+HB0072,Priya R,66.0,Kochi,Standard,2025-03-11,2025-03-12,2100.0,3,Completed,CASH,4.0,1,2025,March,Tuesday,2025-03,2100.0,2100.0,Senior,Budget,0
+HB0107,Vijay R,36.0,Bengaluru,Deluxe,2025-10-12,2025-10-14,3700.0,2,Completed,UPI,5.0,2,2025,October,Sunday,2025-10,7400.0,7400.0,Adult,Premium,0
+HB0271,Rahul S,42.0,Kochi,Suite,2025-04-18,2025-04-21,5800.0,2,Cancelled,CARD,,3,2025,April,Friday,2025-04,17400.0,0.0,Adult,Premium,1
+HB0436,Vijay S,67.0,Mumbai,Standard,2025-02-15,2025-02-20,2300.0,2,Cancelled,UPI,,5,2025,February,Saturday,2025-02,11500.0,0.0,Senior,Budget,1
+HB0103,Arun S,26.0,Chennai,Deluxe,2025-10-21,2025-10-24,3300.0,1,Cancelled,CARD,,3,2025,October,Tuesday,2025-10,9900.0,0.0,Young Adult,Premium,1
